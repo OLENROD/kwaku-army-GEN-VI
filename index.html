@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Army HR Solutions GEN VI summary</title>
+<meta name="claude:search" content="A visual summary of the U.S. Army Human Resource Solutions GEN VI RMAS small-business IDIQ, solicitation W519TC27RA015. Flowcharts show how a company gets on the contract and then competes for task orders, the evaluation gates, the required and elective task categories, the corporate experience tests, red flags and key dates. Olive and gold one-page bid briefing with diagrams, tables, a timeline and a checklist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, calm bid/no-bid briefing for a small business.
+   IDEA: a field briefing board: the contract drawn as a route from "apply" to "paid work", with the gates marked.
+   PICTURE: big flowchart in the hero band: apply, selected (everyone qualified), compete per job, perform.
+   COLOUR and TYPE: olive drab dominant band, khaki support panels, one sharp gold accent; Archivo + Inter.
+   LAYOUT: olive hero with flowchart and key figures, then white sections with diagrams, timeline, checklist. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f110b);--ink:light-dark(#16180f,#ecebe2);--mute:light-dark(#555a47,#b4b5a6);
+--olive:light-dark(#3f4a1d,#262d12);--oliveInk:#f3f1e4;--khaki:light-dark(#eeecdf,#1b1f12);
+--line:light-dark(#d6d3c0,#343a24);--gold:light-dark(#b8860b,#e2b23c);--card:light-dark(#ffffff,#151809)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(32px,5vw,50px);font-weight:800}
+h2{font-size:clamp(26px,3.4vw,34px);font-weight:700}
+h3{font-size:19px;font-weight:700}
+p{max-width:68ch;margin:0 0 1em}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--olive);color:var(--oliveInk)}
+.hero p{color:#dcdac9}
+.lede{font-size:17px}
+.note{font-size:13px;color:var(--mute)}
+.hero .note{color:#c4c2ae}
+nav.scroll{display:flex;gap:6px;overflow-x:auto;white-space:nowrap;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+nav a{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:8px;font-size:14px;font-weight:600}
+nav a:hover,nav a:focus-visible{background:var(--khaki);outline:2px solid var(--gold);outline-offset:-2px}
+html{scroll-padding-top:72px}
+figure{margin:0}
+figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.hero figcaption{color:#c4c2ae}
+.flow svg{width:100%;height:auto;display:block}
+.flow .tall{display:none}
+@media(max-width:700px){.flow .wide{display:none}.flow .tall{display:block;max-width:420px;margin:0 auto}}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:1px;background:#5d6935;border:1px solid #5d6935;margin-top:28px}
+.figs div{background:var(--olive);padding:14px 16px}
+.figs b{display:block;font:800 clamp(24px,3vw,32px)/1.1 Archivo,sans-serif;color:#f0c94a;white-space:nowrap}
+.figs span{font-size:14px;color:#dcdac9}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:24px}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:16px}
+.panel{background:var(--khaki);border-radius:12px;padding:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card ul,.panel ul{margin:.3em 0 0;padding-left:1.2em}
+.card li,.panel li{margin:.25em 0}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--olive);color:var(--oliveInk);margin:0 6px 6px 0}
+.alt{background:var(--khaki)}
+.alt .card{background:var(--bg)}
+.bg{border-left:4px solid var(--gold);background:var(--card);border-radius:0 12px 12px 0;padding:16px 20px;margin-top:20px}
+.bg strong{color:var(--gold)}
+.diag svg{width:100%;height:auto;display:block;color:var(--ink)}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--olive)}
+:root[data-theme=dark] .tl,.tl{border-color:light-dark(#3f4a1d,#7d8a4a)}
+.tl li{position:relative;padding:0 0 22px 26px}
+.tl li::before{content:"";position:absolute;left:-10px;top:4px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid light-dark(#3f4a1d,#7d8a4a)}
+.tl li.hot::before{background:var(--gold);border-color:var(--gold)}
+.tl time{display:block;font:700 18px/1.2 Archivo,sans-serif;white-space:nowrap}
+.tl small{color:var(--mute);font-size:14px}
+.check{list-style:none;padding:0;margin:0}
+.check li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}
+.check input{width:22px;height:22px;margin-top:2px;accent-color:#3f4a1d;flex:none}
+.check label{cursor:pointer}
+footer{border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 2.4s ease-in-out infinite}@keyframes p{50%{opacity:.35}}}
+</style>
+<style>
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:Archivo,sans-serif;font-size:14px;background:var(--khaki)}
+td:first-child{font-weight:600;white-space:nowrap}
+.flags{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:12px;counter-reset:f}
+.flags div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px 14px 52px;position:relative;counter-increment:f}
+.flags div::before{content:counter(f);position:absolute;left:14px;top:14px;width:26px;height:26px;border-radius:50%;background:#a3342a;color:#fff;font:700 13px/26px Archivo,sans-serif;text-align:center}
+.flags b{display:block;margin-bottom:2px}
+.flags p{margin:0;font-size:15px}
+.tests{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px;margin:18px 0}
+.tests div{border-top:4px solid var(--gold);background:var(--card);border-radius:0 0 12px 12px;padding:14px 16px}
+.tests b{display:block;font:800 30px/1.1 Archivo,sans-serif}
+.tests span{font-size:15px}
+.req{border:2.5px solid var(--gold)!important}
+.req h3::before{content:"Required · ";color:var(--gold)}
+.el h3::before{content:"Elective · ";color:var(--mute);font-weight:600}
+.scroll{overflow-x:auto}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:600}}
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:12px}
+.plan div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.plan div.last{background:var(--olive);color:var(--oliveInk);border-color:var(--olive)}
+.plan time{display:block;font:800 15px/1.2 Archivo,sans-serif;color:var(--gold);margin-bottom:4px;white-space:nowrap}
+.plan .last time{color:#f0c94a}
+.plan b{display:block;font:700 18px/1.2 Archivo,sans-serif;margin-bottom:6px}
+.plan p{margin:0;font-size:15px}
+.num td:not(:first-child),.num th:not(:first-child){text-align:right;white-space:nowrap}
+.num td:first-child{white-space:normal;font-weight:400}
+.num tfoot td{font-weight:800;border-top:2px solid var(--ink)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:16px}
+.dark{background:var(--olive)!important;color:var(--oliveInk);border-color:var(--olive)!important}
+.dark h3{color:#f0c94a}
+h2+.sub{margin-top:-4px}
+.pickrow{font:700 16px/1.3 Archivo,sans-serif;margin:16px 0 10px}
+</style></head>
+<body>
+
+<header class="band hero">
+<div class="wrap">
+<h1>Army HR Solutions GEN VI: one proposal gets you on a ten-year list, but only if your past contracts pass the experience gate</h1>
+<p class="lede">The U.S. Army (Army Contracting Command – Rock Island) is building a ten-year list of small businesses for recruiting, human resources and administrative support (HRS GEN VI RMAS, solicitation W519TC27RA015). It will award a contract to every offeror that is compliant, rated Acceptable on Technical and Past Performance, and found responsible. No price is submitted to get on the list. The money comes later, from task orders that only listed companies can compete for.</p>
+
+<figure class="flow">
+<svg class="wide" viewBox="0 0 1200 330" role="img" aria-label="Path to award: proposal passes strict compliance check, then the corporate experience gate, then management and staffing approach and past performance, then award and a $2,000 minimum order, then competition for task orders. Failing compliance or corporate experience ends the evaluation.">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="#f0c94a"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="#ff8f7a"/></marker></defs>
+<g fill="none" stroke="#7f8b4e" stroke-dasharray="6 6"><rect x="10" y="14" width="750" height="220" rx="16"/><rect x="780" y="14" width="410" height="220" rx="16"/></g>
+<g font-family="Archivo,sans-serif" font-weight="700" font-size="15" fill="#c4c2ae"><text x="30" y="42">STAGE 1 · GET ON THE LIST (no price)</text><text x="800" y="42">STAGE 2 · EARN REVENUE</text></g>
+<g font-family="Inter,sans-serif" text-anchor="middle">
+<rect x="28" y="62" width="160" height="140" rx="12" fill="#2f3814" stroke="#9aa66a"/>
+<text x="108" y="96" font-size="16" font-weight="700" fill="#fff">1. Compliance</text>
+<text x="108" y="122" font-size="13" fill="#dcdac9">Strict Section L rules</text>
+<text x="108" y="142" font-size="13" fill="#dcdac9">one ZIP via PIEE</text>
+<text x="108" y="176" font-size="13" font-weight="600" fill="#f0c94a">Jan 5, 4 PM CST</text>
+<rect x="216" y="62" width="170" height="140" rx="12" fill="#2f3814" stroke="#f0c94a" stroke-width="2.5"/>
+<text x="301" y="96" font-size="16" font-weight="700" fill="#fff">2. Corporate</text>
+<text x="301" y="116" font-size="16" font-weight="700" fill="#fff">Experience gate</text>
+<text x="301" y="142" font-size="13" fill="#dcdac9">Read first. Fail it and</text>
+<text x="301" y="160" font-size="13" fill="#dcdac9">nothing else is read</text>
+<rect x="414" y="62" width="160" height="140" rx="12" fill="#2f3814" stroke="#9aa66a"/>
+<text x="494" y="96" font-size="16" font-weight="700" fill="#fff">3. Technical</text>
+<text x="494" y="122" font-size="13" fill="#dcdac9">Management approach</text>
+<text x="494" y="142" font-size="13" fill="#dcdac9">Staffing approach</text>
+<text x="494" y="176" font-size="13" font-weight="600" fill="#f0c94a">5 pages each</text>
+<rect x="602" y="62" width="140" height="140" rx="12" fill="#2f3814" stroke="#9aa66a"/>
+<text x="672" y="96" font-size="16" font-weight="700" fill="#fff">4. Past</text>
+<text x="672" y="116" font-size="16" font-weight="700" fill="#fff">Performance</text>
+<text x="672" y="146" font-size="13" fill="#dcdac9">Acceptable, or</text>
+<text x="672" y="164" font-size="13" fill="#dcdac9">neutral if no record</text>
+<rect x="800" y="62" width="160" height="140" rx="12" fill="#2f3814" stroke="#9aa66a"/>
+<text x="880" y="96" font-size="16" font-weight="700" fill="#fff">5. Award</text>
+<text x="880" y="122" font-size="13" fill="#dcdac9">Every qualified offeror</text>
+<text x="880" y="142" font-size="13" fill="#dcdac9">gets one $2,000</text>
+<text x="880" y="162" font-size="13" fill="#dcdac9">minimum order</text>
+<rect x="988" y="62" width="184" height="140" rx="12" fill="#f0c94a"/>
+<text x="1080" y="96" font-size="16" font-weight="800" fill="#16180f">6. Task orders</text>
+<text x="1080" y="122" font-size="13" fill="#16180f">Compete job by job</text>
+<text x="1080" y="142" font-size="13" fill="#16180f">FFP, CPFF or CR</text>
+<text x="1080" y="162" font-size="13" fill="#16180f">price set per order</text>
+<text x="1080" y="186" font-size="13" font-weight="700" fill="#16180f">shared ~$1.52B ceiling</text>
+</g>
+<g stroke="#f0c94a" stroke-width="3" fill="none" marker-end="url(#ah)"><line x1="190" y1="132" x2="211" y2="132"/><line x1="388" y1="132" x2="409" y2="132"/><line x1="576" y1="132" x2="597" y2="132"/><line x1="744" y1="132" x2="795" y2="132"/><line x1="962" y1="132" x2="983" y2="132"/></g>
+<g stroke="#ff8f7a" stroke-width="2.5" fill="none" marker-end="url(#ahr)"><line x1="108" y1="204" x2="108" y2="272"/><line x1="301" y1="204" x2="301" y2="272"/></g>
+<rect x="60" y="276" width="300" height="44" rx="10" fill="none" stroke="#ff8f7a" stroke-width="2"/>
+<text x="210" y="304" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="700" fill="#ffb3a6">Out: proposal not evaluated further</text>
+</svg>
+<svg class="tall" viewBox="0 0 360 690" role="img" aria-label="Path to award: compliance, corporate experience gate, technical approach, past performance, award with $2,000 minimum order, then compete for task orders.">
+<defs><marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="#f0c94a"/></marker></defs>
+<g font-family="Inter,sans-serif" text-anchor="middle">
+<g fill="#2f3814" stroke="#9aa66a"><rect x="20" y="10" width="320" height="80" rx="12"/><rect x="20" y="230" width="320" height="80" rx="12"/><rect x="20" y="340" width="320" height="80" rx="12"/><rect x="20" y="450" width="320" height="80" rx="12"/></g>
+<rect x="20" y="120" width="320" height="80" rx="12" fill="#2f3814" stroke="#f0c94a" stroke-width="2.5"/>
+<rect x="20" y="560" width="320" height="100" rx="12" fill="#f0c94a"/>
+<g font-size="16" font-weight="700" fill="#fff"><text x="180" y="42">1. Compliance (strict)</text><text x="180" y="152">2. Corporate Experience gate</text><text x="180" y="262">3. Management + staffing</text><text x="180" y="372">4. Past Performance</text><text x="180" y="482">5. Award + $2,000 order</text></g>
+<g font-size="13" fill="#dcdac9"><text x="180" y="68">One ZIP via PIEE · Jan 5, 4 PM CST</text><text x="180" y="178">Fail it and nothing else is read</text><text x="180" y="288">5 pages each</text><text x="180" y="398">Acceptable, or neutral if no record</text><text x="180" y="508">Every qualified offeror</text></g>
+<text x="180" y="594" font-size="16" font-weight="800" fill="#16180f">6. Compete for task orders</text>
+<text x="180" y="620" font-size="13" fill="#16180f">Price and contract type set per order</text>
+<text x="180" y="642" font-size="13" font-weight="700" fill="#16180f">Shared ~$1.52B ceiling</text>
+</g>
+<g stroke="#f0c94a" stroke-width="3" fill="none" marker-end="url(#ah2)"><line x1="180" y1="92" x2="180" y2="115"/><line x1="180" y1="202" x2="180" y2="225"/><line x1="180" y1="312" x2="180" y2="335"/><line x1="180" y1="422" x2="180" y2="445"/><line x1="180" y1="532" x2="180" y2="555"/></g>
+</svg>
+<figcaption>The evaluation order, as described in the webinar slides and solicitation analysis. A strict compliance failure or an Unacceptable Corporate Experience rating ends the review early.</figcaption>
+</figure>
+
+<div class="figs">
+<div><b>$1.52B</b><span>shared ceiling ($1,522,318,030.19)</span></div>
+<div><b>5 + 5 yrs</b><span>base period plus one option</span></div>
+<div><b>$2,000</b><span>minimum guarantee per awardee</span></div>
+<div><b>$0</b><span>price evaluated for the base award</span></div>
+<div><b>Jan 5, 2027</b><span>due 4:00 PM CST (5:00 PM EST)</span></div>
+</div>
+</div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+<a href="#glance">At a glance</a><a href="#work">Task categories</a><a href="#scope">Scope phases</a><a href="#volumes">Proposal structure</a><a href="#eval">Evaluation</a><a href="#gate">Experience gate</a><a href="#matrix">Scoring matrix</a><a href="#staff">Management and staffing</a><a href="#pp">Past performance</a><a href="#team">Teaming</a><a href="#flags">Red flags</a><a href="#dates">Key dates</a><a href="#plan">Four-week plan</a><a href="#hours">Effort</a><a href="#after">After award</a><a href="#who">Who should look</a><a href="#next">Checklist</a>
+</nav>
+
+<section class="band" id="glance">
+<div class="wrap">
+<h2>The contract at a glance</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Item</th><th>Details</th></tr></thead>
+<tbody>
+<tr><td>Buyer</td><td>Department of War (Department of Defense), U.S. Army, Army Contracting Command – Rock Island (ACC-RI), for the Human Resource Solutions Project Office</td></tr>
+<tr><td>Program</td><td>Human Resource Solutions (HRS) GEN VI, Recruiting, Management and Administrative Support (RMAS)</td></tr>
+<tr><td>Solicitation</td><td>W519TC27RA015. It replaces earlier draft number W519TC26RA076, and all earlier drafts are superseded. Work only from the final package.</td></tr>
+<tr><td>Vehicle</td><td>Multiple-award IDIQ. Award to every offeror that is compliant, rated Acceptable and found responsible.</td></tr>
+<tr><td>Set-aside</td><td>100% small business · NAICS 541612 ($29M size standard) · PSC R408</td></tr>
+<tr><td>Term</td><td>10 years: one 5-year base period plus one 5-year option period. Awards may be staggered, but all contracts share the same base-period end date.</td></tr>
+<tr><td>Ceiling</td><td>$1,522,318,030.19 total estimated cumulative ceiling for the RMAS suite, shared by all awardees</td></tr>
+<tr><td>Minimum</td><td>$2,000 per IDIQ contract, met once through a single task order</td></tr>
+<tr><td>Pricing</td><td>None for the base award. Price and contract type (firm-fixed-price, cost-plus-fixed-fee or cost-reimbursement) are set in each task order.</td></tr>
+<tr><td>Place</td><td>Various U.S. (CONUS) and overseas (OCONUS) locations, at contractor or government sites set in each task order. Some orders may need 24-hour operations, shift work or surge support.</td></tr>
+<tr><td>Clearance</td><td>A SECRET facility clearance is not required to win the IDIQ. You must hold one or be able to get one after award, and only active SECRET holders can bid on orders that require it.</td></tr>
+<tr><td>Rules</td><td>Federal procurement under the Revolutionary FAR Overhaul (RFO FAR)</td></tr>
+</tbody></table></div>
+</div>
+</section>
+
+<section class="band alt" id="work">
+<div class="wrap">
+<h2>One required task category, plus exactly two electives</h2>
+<p>The work is split into five task categories in Section 2.2 of the Performance Work Statement. Every offeror must show experience in Recruiting and Retention, and then pick exactly two of the four electives.</p>
+<div class="grid4" style="grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))">
+<div class="card req"><h3>2.2.2 Recruiting and Retention</h3><ul><li>Applicant and personnel tracking</li><li>Workforce and market assessments</li><li>Recruiting and retention, information handling</li><li>Counseling and recruiter credentialing</li><li>Active-to-Reserve and Active-to-Guard transition support</li></ul></div>
+</div>
+<p class="pickrow">Pick exactly two:</p>
+<div class="grid4">
+<div class="card el"><h3>2.2.1 Professional Program Support</h3><ul><li>Business and program management, policy analysis</li><li>Data analysis and market research</li><li>IT, HR systems integration and help desk</li></ul></div>
+<div class="card el"><h3>2.2.3 Logistical / Operational</h3><ul><li>Facilitation, training, outreach</li><li>Property management, distribution</li><li>Technical writing, event planning</li></ul></div>
+<div class="card el"><h3>2.2.4 General Administration</h3><ul><li>Reception and ombudsman services</li><li>Schedule and records management</li><li>Trend identification</li></ul></div>
+<div class="card el"><h3>2.2.5 Special Programs</h3><ul><li>Protocol</li><li>Recognition and ceremonies</li><li>Public relations</li></ul></div>
+</div>
+</div>
+</section>
+
+
+<section class="band" id="scope">
+<div class="wrap">
+<h2>The scope in six phases</h2>
+<p>The solicitation analysis lays out the work in six phases that follow the PWS task categories (Attachment 0001) and the ordering terms in Section H.</p>
+<div class="grid3">
+<div class="card"><h3>1. Getting on the contract</h3><ul><li>Submit one proposal covering Technical and Past Performance, with no price or cost volume</li><li>Receive a base IDIQ contract if rated Acceptable on both factors and found responsible</li><li>Awards may be staggered; all contracts share the same base-period end date</li><li>The government may on-ramp more contractors later</li></ul></div>
+<div class="card req"><h3>2. Recruiting and Retention Support (PWS 2.2.2)</h3><ul><li>Applicant and personnel tracking</li><li>Workforce and market assessments</li><li>Counseling and recruiter credentialing and qualification</li><li>Active-to-Reserve and Active-to-Guard transition support</li></ul></div>
+<div class="card"><h3>3. Program and Business Management Support</h3><ul><li>Program and business management, policy and operational support</li><li>Data analysis and market research</li><li>HR information technology integration, enhancements and help desk support</li></ul></div>
+<div class="card"><h3>4. Administrative and Operational Support</h3><ul><li>Training, outreach and facilitation</li><li>Property management, technical writing, records and schedule management</li><li>Reception services and Soldier and family ombudsman services</li></ul></div>
+<div class="card"><h3>5. Protocol, Public Relations and Events</h3><ul><li>Recruiting campaigns and public relations support</li><li>Events, high-visibility visits and recognition ceremonies</li></ul></div>
+<div class="card dark"><h3>6. Task order competition and performance</h3><ul><li>Task orders define and compete specific requirements; price is evaluated at this level</li><li>Workloads may surge or shift with policy, mission or site changes</li><li>Work at U.S. and overseas sites; travel may be required</li><li>Some orders need a SECRET facility clearance, personnel clearances or network access</li><li>A Contract Manager and Alternate Contract Manager oversee the work</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="volumes">
+<div class="wrap">
+<h2>Three volumes, one ZIP, no price</h2>
+<div class="grid2">
+<div style="display:grid;gap:12px">
+<div class="card"><h3>Volume I · Technical · Subfactor 1: Corporate Experience</h3><p style="margin:0">Self-Scoring Matrix (native Excel) plus one Single Substantiating PDF. No page limit.</p></div>
+<div class="card"><h3>Volume I · Technical · Subfactor 2: Management and Staffing</h3><p style="margin:0">Management narrative (5 pages), staffing narrative (5 pages), Contract Manager and Alternate Contract Manager resumes (2 pages each).</p></div>
+<div class="card"><h3>Volume II · Past Performance</h3><p style="margin:0">45 pages, using up to 3 of your designated Qualifying Contracts.</p></div>
+<div class="card"><h3>Volume III · Offer documents</h3><p style="margin:0">SF33, Section K, OCI (organizational conflict of interest) statement, JV and subcontract agreements.</p></div>
+</div>
+<div class="card dark"><h3>Format rules</h3><ul>
+<li>Arial or Times New Roman, 12 point; tables and graphics 10 point</li>
+<li>Single spaced, a blank line between paragraphs, 1-inch margins</li>
+<li>Searchable PDF; no embedded files, hyperlinks or URLs, not even as plain text</li>
+<li>Company name, date, RFP number and page number on every page</li>
+<li>One ZIP, 1.9 GB maximum; no passwords, no .exe files, every element a separate file</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="eval">
+<div class="wrap">
+<h2>Four pass/fail checks, in order</h2>
+<p>Award goes to every offeror that passes all four and is found responsible. There is no price, no ranking and no tradeoff.</p>
+<div class="grid4">
+<div class="card"><h3>1. Compliance check</h3><p style="margin:0">Strict compliance items are reviewed first. A miss ends the review.</p></div>
+<div class="card"><h3>2. Subfactor 1 gate</h3><p style="margin:0">Corporate Experience: Acceptable on every criterion, or you're out.</p></div>
+<div class="card"><h3>3. Subfactor 2</h3><p style="margin:0">Management and Staffing: Acceptable means risk no worse than moderate.</p></div>
+<div class="card"><h3>4. Past Performance</h3><p style="margin:0">Acceptable, or neutral if there is no relevant record.</p></div>
+</div>
+<div class="bg"><p style="margin:0"><strong>Make the first proposal your best.</strong> The Army may use AI tools to help review proposals, but all ratings and award decisions stay with government evaluators.</p></div>
+</div>
+</section>
+<section class="band alt" id="gate">
+<div class="wrap">
+<h2>Corporate Experience is the gate: pick your Qualifying Contracts before writing anything</h2>
+<p>Corporate Experience (Subfactor 1) is evaluated first. An Unacceptable rating ends the evaluation, so the management approach, staffing approach and past performance are never opened. You prove experience with Qualifying Contracts, and your portfolio must pass every test below.</p>
+<div class="tests">
+<div><b>2+</b><span>Qualifying Contracts that are prime work, including one in a mandatory category</span></div>
+<div><b>3</b><span>distinct locations performed at the same time, for at least 90 overlapping days</span></div>
+<div><b>$1M</b><span>of work in one continuous 12-month period on at least one contract</span></div>
+<div><b>1 yr</b><span>of consecutive performance within the 5 years before the solicitation was released</span></div>
+</div>
+<div class="grid2" style="margin-top:20px">
+<div class="card"><h3>Each Qualifying Contract must be</h3><ul>
+<li>A single contract, task order, BPA call or OTA, with master and order numbers</li>
+<li>Recent: 1 year of consecutive performance within the last 5 years</li>
+<li>Services only: no supply, hardware or license-only contracts</li>
+<li>Technically relevant to the task category claimed, with pinpoint evidence</li></ul></div>
+<div class="card"><h3>The portfolio must also show</h3><ul>
+<li>At least 2 QCs performed directly as prime, one of them in Recruiting and Retention</li>
+<li>No more than 3 QCs per task category</li>
+<li>Evidence must be official: signed award documents, bilaterally incorporated PWS or SOW excerpts, and bilateral modifications. Self-written summaries are accepted only in the labeled Task-Mapping Narrative.</li></ul></div>
+</div>
+<div class="grid2" style="margin-top:16px">
+<div class="panel"><h3>What counts</h3><ul>
+<li>Each Qualifying Contract is a single contract, task order, BPA call or OTA. For an order, give both the master contract number and the order number.</li>
+<li>Recency is measured by performance, not award date. An older contract can still qualify through a recent option period or order.</li>
+<li>No Recruiting and Retention experience of your own? A Joint Venture member can bring it, and a Major Subcontractor's contract can support an elective.</li>
+<li>For a Joint Venture, work by a JV member counts. Under an SBA Mentor-Protégé JV, the mentor's work may be used.</li>
+<li>Work performed under the primary NAICS 541612 is pre-approved as technically relevant.</li></ul></div>
+<div class="panel"><h3>What doesn't</h3><ul>
+<li>Adding up option periods, task orders or calls to reach $1M, or using annualized averages. For an IDIQ or BPA, the test applies to a single order, not the vehicle ceiling.</li>
+<li>Buildings on the same installation (they count as one location) and employee home offices.</li>
+<li>Marketing material and self-written project narratives. Proof must be official documents: awards, bilaterally signed work statements and modifications, in one Single Substantiating PDF.</li>
+<li>Any “Yes” in the Self-Scoring Matrix without an exact document, page and paragraph citation. The government may change it to “No”.</li></ul></div>
+</div>
+</div>
+</section>
+
+
+<section class="band" id="matrix">
+<div class="wrap">
+<h2>Self-Scoring Matrix: every claim needs a pinpoint citation</h2>
+<p>Attachment 0004, submitted in native Excel. These are the columns you fill in.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Column</th><th>What goes in it</th></tr></thead>
+<tbody>
+<tr><td>E · Offeror Claim</td><td>Yes, No or N/A. N/A is never allowed on a mandatory row.</td></tr>
+<tr><td>F · QC Submitter</td><td>Prime Contractor or Major Subcontractor</td></tr>
+<tr><td>G · Performance Role</td><td>Whether that work was performed as prime or as a sub</td></tr>
+<tr><td>H · Work Sample ID</td><td>QC-01, QC-02 and so on, reused across rows</td></tr>
+<tr><td>I · Contract Document</td><td>The official document relied on, such as a PWS or Modification 03</td></tr>
+<tr><td>J · Location Proof</td><td>Document, compiled-PDF page, section and paragraph</td></tr>
+<tr><td>K · Clarifying Notes</td><td>Affiliate relationships and Task-Mapping Narrative reference</td></tr>
+</tbody></table></div>
+<div class="bg"><p style="margin:0"><strong>Two hard rules.</strong> A Yes without a complete citation in columns H to J counts as No. Any blank cell in E to K makes the proposal non-compliant.</p></div>
+</div>
+</section>
+
+<section class="band alt" id="staff">
+<div class="wrap">
+<h2>Subfactor 2: two five-page narratives and two key people</h2>
+<div class="grid3">
+<div class="card"><h3>Management · 5 pages</h3><ul><li>Managing many task orders with a dispersed workforce, including overseas</li><li>Quality control, performance metrics and WAWF invoicing</li><li>Managing changes to scope, schedule or resources</li><li>Issue resolution and continuous improvement</li></ul></div>
+<div class="card"><h3>Staffing · 5 pages</h3><ul><li>Org chart naming every sub and JV member by legal name, mapped to PWS areas</li><li>Major Subcontractors shown as Tier 1</li><li>Recruiting, hiring, retention and competitive pay</li><li>Surge and hard-to-fill U.S. and overseas sites</li></ul></div>
+<div class="card dark"><h3>Contract Manager and Alternate</h3><ul><li>MA or MS in business, management or a related field</li><li>Resumes with month and year dates, 2 pages each</li><li>Signed commitment letter, or employment confirmation for current staff</li><li>Available 0800 to 1700 Eastern, Monday to Friday</li><li>No substitutions for the education and experience requirements</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="pp">
+<div class="wrap">
+<h2>Past Performance: reuse your QCs, prove relevance, send the questionnaires</h2>
+<div class="grid3">
+<div class="card"><h3>What you submit</h3><p>Up to 3 QCs from Volume I, in 45 pages total.</p><p style="margin:0">No new references, except one extra for each Major Subcontractor not covered by those QCs.</p></div>
+<div class="card"><h3>To be relevant</h3><ul><li>Performance of at least one core PWS task category</li><li>$250,000 performed in one continuous 12-month period</li><li>At least 2 labor categories at 2 or more places of performance</li></ul></div>
+<div class="card dark"><h3>Questionnaires (PPQs) · Attachment 0008</h3><ul><li>Complete Part I and send it to the customer, who returns it to the Army mailbox</li><li>A final CPARS can replace a PPQ for a federal reference</li><li>PPQ point-of-contact list in a Word table, emailed by January 5</li><li>A missing contact list makes the proposal non-compliant</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="team">
+<div class="wrap">
+<h2>Teaming: JVs and Major Subcontractors can fill your gaps</h2>
+<div class="grid2">
+<div class="card"><h3>Joint Venture</h3><ul><li>Registered in SAM.gov with its own UEI; full JV Agreement in Volume III</li><li>Work by a JV member counts as prime work</li><li>Mentor experience counts for Mentor-Protégé JVs</li><li>Each member submits its own socioeconomic representations</li></ul></div>
+<div class="card"><h3>Major Subcontractor</h3><ul><li>Tier 1 on the org chart, performing a major or critical part</li><li>Executed subcontract agreement in place by the due date</li><li>Can supply elective-category QCs, whatever its size</li><li>Needs a commitment letter and past performance consent</li></ul></div>
+</div>
+<div class="bg"><p style="margin:0"><strong>Multiple teams are allowed.</strong> Joining more than one proposal won't count against you by itself. Disclose any actual or potential conflict.</p></div>
+</div>
+</section>
+<section class="band" id="flags">
+<div class="wrap">
+<h2>Red flags that can knock a proposal out</h2>
+<p>From the solicitation analysis. The experience-gate traps are covered above, so these are the rest, plus the two biggest gate traps.</p>
+<div class="flags">
+<div><b>Corporate Experience is read first</b><p>Fail it and nothing else in your proposal is read.</p></div>
+<div><b>Recruiting and Retention is mandatory</b><p>Every offeror needs a Qualifying Contract in PWS 2.2.2, plus exactly two electives.</p></div>
+<div><b>The Excel Self-Scoring Matrix can't be altered</b><p>Attachment 0004 goes in native Excel. Editing pre-filled columns, adding or deleting rows, unprotecting cells or changing a formula makes the proposal non-compliant.</p></div>
+<div><b>Strict compliance rules come before evaluation</b><p>Any exception to the RFP terms, an altered matrix, or a missing Past Performance Questionnaire contact list removes the proposal. Build a compliance checklist from Section L.</p></div>
+<div><b>PIEE only, one ZIP file</b><p>Submit through the PIEE Solicitation Module as one ZIP under 1.9 GB, each element a separate file. No mail, hand delivery, third-party FTP or DoD SAFE. Confirm receipt with ACC-RI and set up PIEE registration and roles early.</p></div>
+<div><b>Questions closed December 7, 2026</b><p>Anything still unclear has to be settled from the documents and the posted answers on SAM.gov and PIEE.</p></div>
+<div><b>Tight page limits and named key personnel</b><p>Management and staffing approaches are 5 pages each. Name a Contract Manager and Alternate, with two-page resumes showing month-and-year employment dates. No substitutions for education and experience requirements.</p></div>
+<div><b>Award is a seat, not a workload</b><p>The guarantee is a one-time $2,000. Revenue comes only from winning task orders, some of which need an active SECRET facility clearance.</p></div>
+</div>
+<h3 style="margin-top:28px">Six ways to be rejected before anyone reads your proposal</h3>
+<div class="flags">
+<div><b>An altered or incomplete matrix</b><p>Native Excel only; no edited columns, rows or formulas; no blank cells in E to K.</p></div>
+<div><b>Wrong file package</b><p>One standard ZIP through PIEE. No .exe, no passwords, every element a separate file.</p></div>
+<div><b>Missing PPQ contact list</b><p>A Word table, emailed by the due date, listing every person who received a PPQ.</p></div>
+<div><b>Any exception to the terms</b><p>Taking exception to any RFP term or condition makes the proposal unacceptable.</p></div>
+<div><b>Unsupported Major Subcontractors</b><p>No executed subcontract agreement, or no extra past performance reference.</p></div>
+<div><b>Links and URLs in the text</b><p>Hyperlinks and web addresses are prohibited, even as plain text.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="dates">
+<div class="wrap grid2">
+<div>
+<h2>Key dates</h2>
+<p>Proposals are due on the first Tuesday of 2027. The invite's “5:00 PM EST” and the solicitation's “4:00 PM CST” are the same moment.</p>
+<p class="note">Times as given in the sources. The award date is not stated.</p>
+</div>
+<ol class="tl">
+<li><time>Jun 5, 2026</time>Industry Day (ACC-NJ) <small>draft W15QKN-26-R-A001</small></li>
+<li><time>Oct 19, 2026</time>Second draft RFP (ACC-RI) <small>notice W519TC-26-R-AHRS</small></li>
+<li><time>Dec 7, 2026 · 4:00 PM CST</time>Questions closed <small>answers posted to SAM.gov and PIEE</small></li>
+<li><time>Dec 9, 2026 · 1:00 PM ET</time>Virtual pre-proposal webinar</li>
+<li class="hot"><time datetime="2027-01-05T16:00-06:00">Jan 5, 2027 · 4:00 PM CST</time>Proposals due, plus completed Past Performance Questionnaires <small>late questionnaires may be considered up to 30 days</small></li>
+<li><time>Through Sep 3, 2028</time>Your proposal must stay valid <small>per Section L.1.1</small></li>
+</ol>
+</div>
+</section>
+
+
+<section class="band" id="plan">
+<div class="wrap">
+<h2>A four-week plan to a compliant proposal</h2>
+<p>The timeline suggested in the webinar, working back from the deadline.</p>
+<div class="plan">
+<div><time>Dec 9 – 12</time><b>Pick your QCs</b><p>Choose two electives, test each QC against every rule, decide on teaming.</p></div>
+<div><time>Dec 14 – 18</time><b>Lock the team</b><p>Send PPQs, sign subcontract agreements, confirm the Contract Manager and Alternate.</p></div>
+<div><time>Dec 21 – 31</time><b>Build Volume I</b><p>Single Substantiating PDF, matrix citations, the two 5-page narratives.</p></div>
+<div><time>Jan 1 – 3</time><b>Close the gaps</b><p>Volumes II and III, PPQ contact list, full compliance check.</p></div>
+<div class="last"><time>Jan 4</time><b>Upload early</b><p>Submit the ZIP in PIEE and confirm receipt before Jan 5 at 4 PM CST.</p></div>
+</div>
+<h3 style="margin-top:28px">Six moves that keep you in the pool</h3>
+<div class="grid3">
+<div class="card"><b>Build the PDF and matrix together.</b> Lock compiled-PDF page numbers before you write a single Column J citation.</div>
+<div class="card"><b>Prove it with signed documents.</b> Award forms, incorporated PWS excerpts and bilateral mods, with the cited text highlighted.</div>
+<div class="card"><b>Check the portfolio tests early.</b> Three concurrent locations with 90-day overlap, and $1M in a single 12-month period.</div>
+<div class="card"><b>Pick electives you can prove.</b> Exactly two, each backed by at least one valid QC with pinpoint evidence.</div>
+<div class="card"><b>Confirm the Contract Manager and Alternate degrees.</b> MA or MS required, with month-and-year resume dates and signed letters.</div>
+<div class="card dark"><b>Send PPQs this week.</b> Track every recipient for the Word contact list due January 5.</div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="hours">
+<div class="wrap grid2">
+<div>
+<h2>Expect 52 to 105 hours of work</h2>
+<p>The solicitation analysis estimates the effort for a compliant proposal, with about 76 hours as the realistic case.</p>
+<div class="tests" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div><b>52</b><span>optimistic</span></div><div style="border-top-color:#a3342a"><b>76</b><span>realistic</span></div><div><b>105</b><span>pessimistic</span></div></div>
+<p class="note">The first rows of the estimate were not in the screenshot. They are grouped below as the difference from the totals.</p>
+</div>
+<div class="scroll"><table class="num">
+<thead><tr><th>Task</th><th>Low</th><th>Likely</th><th>High</th></tr></thead>
+<tbody>
+<tr><td>Earlier tasks (not in screenshot)</td><td>14</td><td>20</td><td>28</td></tr>
+<tr><td>Single Substantiating PDF and pinpoint citations</td><td>6</td><td>9</td><td>12</td></tr>
+<tr><td>Corporate Experience task-mapping narrative</td><td>3</td><td>5</td><td>7</td></tr>
+<tr><td>Management approach narrative (5 pages)</td><td>5</td><td>7</td><td>9</td></tr>
+<tr><td>Staffing approach narrative and org chart</td><td>5</td><td>7</td><td>9</td></tr>
+<tr><td>Key personnel resumes and commitment letters</td><td>2</td><td>3</td><td>5</td></tr>
+<tr><td>Volume II Past Performance (45 pages)</td><td>7</td><td>10</td><td>14</td></tr>
+<tr><td>Questionnaire transmittal and PPQ contact list</td><td>2</td><td>3</td><td>4</td></tr>
+<tr><td>Volume III forms, OCI disclosure, teaming agreements</td><td>3</td><td>4</td><td>6</td></tr>
+<tr><td>Strict compliance review, formatting, file naming</td><td>3</td><td>5</td><td>7</td></tr>
+<tr><td>PIEE ZIP packaging and submission</td><td>2</td><td>3</td><td>4</td></tr>
+</tbody>
+<tfoot><tr><td>Total hours</td><td>52</td><td>76</td><td>105</td></tr></tfoot>
+</table></div>
+</div>
+</section>
+<section class="band" id="after">
+<div class="wrap">
+<h2>After award: each job is its own competition</h2>
+<figure class="diag">
+<svg viewBox="0 0 1000 300" role="img" aria-label="After award: the $2,000 minimum task order, then the Army issues task order solicitations setting price, contract type, location and key personnel; contract holders compete; the Army can mark holders dormant, off-ramp them for performance, or on-ramp new contractors.">
+<defs><marker id="a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+<g font-family="Inter,sans-serif" text-anchor="middle" fill="currentColor">
+<rect x="10" y="40" width="200" height="100" rx="12" fill="none" stroke="currentColor"/><text x="110" y="80" font-size="15" font-weight="700">$2,000 minimum order</text><text x="110" y="104" font-size="13">one per awardee</text>
+<rect x="260" y="40" width="220" height="100" rx="12" fill="none" stroke="currentColor"/><text x="370" y="76" font-size="15" font-weight="700">Task order solicitation</text><text x="370" y="100" font-size="13">sets price, contract type,</text><text x="370" y="118" font-size="13">location, key personnel</text>
+<rect x="530" y="40" width="190" height="100" rx="12" fill="none" stroke="currentColor"/><text x="625" y="80" font-size="15" font-weight="700">Holders compete</text><text x="625" y="104" font-size="13">SECRET orders: FCL only</text>
+<rect x="770" y="40" width="220" height="100" rx="12" fill="#b8860b"/><text x="880" y="80" font-size="15" font-weight="800" fill="#16180f">Winner performs</text><text x="880" y="104" font-size="13" fill="#16180f">draws down shared ceiling</text>
+<rect x="260" y="200" width="460" height="80" rx="12" fill="none" stroke="currentColor" stroke-dasharray="5 5"/><text x="490" y="232" font-size="15" font-weight="700">Staying on the contract</text><text x="490" y="256" font-size="13">The Army can mark holders dormant, off-ramp them for performance, or on-ramp new ones</text>
+</g>
+<g stroke="currentColor" stroke-width="2" fill="none" marker-end="url(#a4)"><line x1="212" y1="90" x2="255" y2="90"/><line x1="482" y1="90" x2="525" y2="90"/><line x1="722" y1="90" x2="765" y2="90"/><path d="M880 142 V170 H370 V145"/></g>
+<text x="625" y="164" font-family="Inter,sans-serif" font-size="13" fill="currentColor" text-anchor="middle">next order</text>
+</svg>
+<figcaption>Getting on the contract buys a seat at each competition. Work, revenue and the right to stay depend on winning and performing orders.</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="band alt" id="who">
+<div class="wrap">
+<h2>Who should look</h2>
+<p>Small businesses with recruiting and HR experience. The invite and slides name six kinds of firms.</p>
+<div class="grid4">
+<div class="card"><h3>HR consulting</h3><p>Contracts under the primary NAICS 541612 are pre-approved as technically relevant.</p></div>
+<div class="card"><h3>Management and admin consulting</h3><p>Program analysis, policy, data analysis and general administration.</p></div>
+<div class="card"><h3>Staffing and temporary help</h3><p>Recruiting, hiring and retaining staff across dispersed U.S. and overseas sites.</p></div>
+<div class="card"><h3>Recruiting, placement, executive search</h3><p>A direct fit for the required Recruiting and Retention category.</p></div>
+<div class="card"><h3>Professional employer organizations</h3><p>Personnel administration and HR support at scale.</p></div>
+<div class="card"><h3>Training, outreach, events</h3><p>Facilitation, outreach, protocol, ceremonies and public relations.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="next">
+<div class="wrap">
+<h2>Bid / no-bid checklist</h2>
+<p>Built from the facts above. Ticks stay in this browser only.</p>
+<ul class="check" id="cl"></ul>
+</div>
+</section>
+
+<footer class="band">
+<div class="wrap"><p class="note">Unofficial summary. Sources: the webinar registration notice for the Virtual Pre-Proposal Conference, and screenshots of a consultant's webinar deck and solicitation analysis on HRS GEN VI RMAS, which cite Solicitation W519TC27RA015, Attachment 0001 (PWS), Attachment 0002 (Section L), Attachment 0003 (Section M) and the RFP notice. Always confirm every rule against the official solicitation package on SAM.gov and PIEE.</p></div>
+</footer>
+
+<script>
+{
+const items=[
+"Download the final W519TC27RA015 package and ignore all earlier drafts",
+"Confirm you are small under NAICS 541612 ($29M size standard)",
+"Find a Qualifying Contract in Recruiting and Retention (PWS 2.2.2), your own or a JV member's",
+"Choose exactly two elective categories and match a contract to each",
+"Check the portfolio tests: 2+ prime contracts, 3 simultaneous locations, $1M in one 12-month period, recent performance",
+"Gather official documents and build the Single Substantiating PDF with pinpoint citations",
+"Fill in the Excel Self-Scoring Matrix (Attachment 0004) without altering it",
+"Decide on teaming: Joint Venture, Mentor-Protégé JV or Major Subcontractor",
+"Name the Contract Manager and Alternate and prepare two-page resumes",
+"Write the management and staffing approaches (5 pages each)",
+"Send Past Performance Questionnaires and include the contact list",
+"Set up PIEE registration and roles now",
+"Build a Section L compliance checklist and review against it",
+"Upload one ZIP (under 1.9 GB) to PIEE before Jan 5, 2027, 4:00 PM CST, then confirm receipt",
+"Plan for a SECRET facility clearance if you want orders that require one",
+"Check every QC is services only, with no more than 3 QCs per task category",
+"Confirm the Contract Manager and Alternate hold an MA or MS and are available 0800 to 1700 Eastern",
+"Remove every hyperlink and URL, and follow the font, margin and page header rules",
+"For a JV: SAM.gov registration with its own UEI and the full JV Agreement in Volume III",
+"For a Major Subcontractor: executed subcontract agreement, commitment letter and past performance consent",
+"Fill every cell in matrix columns E to K"];
+let saved={};try{saved=JSON.parse(localStorage.getItem('gen6-check2')||'{}')}catch(e){}
+const cl=document.getElementById('cl');
+cl.innerHTML=items.map((t,i)=>`<li><input type="checkbox" id="c${i}" ${saved[i]?'checked':''}><label for="c${i}">${t}</label></li>`).join('');
+cl.addEventListener('change',e=>{saved[e.target.id.slice(1)]=e.target.checked;try{localStorage.setItem('gen6-check2',JSON.stringify(saved))}catch(err){}});
+}
+</script>
+<script>for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}</script>
+</body>
+</html>
