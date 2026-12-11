@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Army HR Solutions GEN VI summary</title>
-<meta name="claude:search" content="A visual summary of the U.S. Army Human Resource Solutions GEN VI RMAS small-business IDIQ, solicitation W519TC27RA015. Flowcharts show how a company gets on the contract and then competes for task orders, the evaluation gates, the required and elective task categories, the corporate experience tests, red flags and key dates. Olive and gold one-page bid briefing with diagrams, tables, a timeline and a checklist.">
+<meta name="claude:search" content="Opens on a password-protected KWAKU Rediscovered front page in navy and gold. Includes an interactive KWAKU recruiting diagnostic with 1 to 5 scoring, relevance grades and a priority matrix, and a separate KWAKU Rediscovered tab with a SWOT, PESTEL, business model canvas, Gantt charts and a strategy for joining the contract. A visual summary of the U.S. Army Human Resource Solutions GEN VI RMAS small-business IDIQ, solicitation W519TC27RA015. Flowcharts show how a company gets on the contract and then competes for task orders, the evaluation gates, the required and elective task categories, the corporate experience tests, red flags and key dates. Olive and gold one-page bid briefing with diagrams, tables, a timeline and a checklist.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -32,9 +32,16 @@ p{max-width:68ch;margin:0 0 1em}
 .lede{font-size:17px}
 .note{font-size:13px;color:var(--mute)}
 .hero .note{color:#c4c2ae}
-nav.scroll{display:flex;gap:6px;overflow-x:auto;white-space:nowrap;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
-@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
-nav a{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:8px;font-size:14px;font-weight:600}
+nav.scroll{display:flex;gap:6px;overflow-x:auto;white-space:nowrap;padding:8px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:5}
+nav.scroll .navt{display:none}
+nav a{flex:none;color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:8px;font-size:14px;font-weight:600;line-height:1.3}
+nav a.on{background:var(--olive);color:var(--oliveInk)}
+@media(min-width:800px){
+body{padding-left:230px}
+nav.scroll{position:fixed;left:0;top:0;bottom:0;width:230px;flex-direction:column;gap:2px;overflow-x:hidden;overflow-y:auto;white-space:normal;padding:22px 14px;border-bottom:0;border-right:1px solid var(--line);background:var(--khaki)}
+nav.scroll .navt{display:block;font:800 17px/1.2 Archivo,sans-serif;padding:0 12px 14px;margin-bottom:6px;border-bottom:1px solid var(--line)}
+nav a{padding:9px 12px}
+html{scroll-padding-top:16px}}
 nav a:hover,nav a:focus-visible{background:var(--khaki);outline:2px solid var(--gold);outline-offset:-2px}
 html{scroll-padding-top:72px}
 figure{margin:0}
@@ -45,7 +52,7 @@ figcaption{font-size:14px;color:var(--mute);margin-top:8px}
 @media(max-width:700px){.flow .wide{display:none}.flow .tall{display:block;max-width:420px;margin:0 auto}}
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:1px;background:#5d6935;border:1px solid #5d6935;margin-top:28px}
 .figs div{background:var(--olive);padding:14px 16px}
-.figs b{display:block;font:800 clamp(24px,3vw,32px)/1.1 Archivo,sans-serif;color:#f0c94a;white-space:nowrap}
+.figs b{display:block;font:800 clamp(22px,2.3vw,30px)/1.1 Archivo,sans-serif;color:#f0c94a;white-space:nowrap}
 .figs span{font-size:14px;color:#dcdac9}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:24px}
 .grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:16px}
@@ -106,10 +113,213 @@ td:first-child{font-weight:600;white-space:nowrap}
 .dark{background:var(--olive)!important;color:var(--oliveInk);border-color:var(--olive)!important}
 .dark h3{color:#f0c94a}
 h2+.sub{margin-top:-4px}
+.bars{display:grid;gap:10px;margin-top:8px}
+.bars div{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) 3.5em;align-items:center;gap:10px;font-size:15px}
+.bars i{display:block;height:22px;background:var(--olive);border-radius:4px}
+:root[data-theme=dark] .bars i{background:#7d8a4a}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .bars i{background:#7d8a4a}}
+.bars span{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.raf{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:28px;align-items:center}
+@media(max-width:700px){.raf{grid-template-columns:minmax(0,1fr)}.raf svg{max-width:240px;margin:0 auto}}
+.raf svg{width:100%;height:auto;display:block}
+.ladder{display:grid;gap:8px}
+.ladder div{border-radius:10px;padding:12px 16px;background:var(--card);border:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}
+.ladder b{font-family:Archivo,sans-serif}
+.ladder em{font-style:normal;font-weight:700;white-space:nowrap;color:var(--gold)}
+.ladder small{grid-column:1/-1;color:var(--mute);font-size:14px}
+.offer{border:2px dashed var(--line);border-radius:14px;padding:20px}
+
+.kw{--kwn:#0f2747;--kwg:#c9a227}
+.kwhero{background:#0f2747;color:#eef2f8}
+.kwhero p{color:#d3dcea}.kwnote{color:#aebbd0!important}
+.kwtop{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-bottom:22px}
+.kwlogo{height:72px;width:auto;border-radius:8px;display:block}
+.backbtn{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:999px;background:#c9a227;color:#10203a;font-weight:700;text-decoration:none}
+.backbtn:focus-visible,.backbtn:hover{outline:3px solid #fff;outline-offset:2px}
+.backbtn.dark2{background:#0f2747;color:#fff;margin-top:18px}
+.kwfigs{background:#2a4369;border-color:#2a4369}.kwfigs div{background:#0f2747}.kwfigs b{color:#f0c94a}.kwfigs span{color:#d3dcea}
+.kw .bg{border-left-color:#c9a227}
+.kwcard{border-top:4px solid #0f2747}
+.fit{display:grid;gap:12px}
+.fit .row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:6px 16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.fit .t b{display:block;font-family:Archivo,sans-serif}.fit .t small{color:var(--mute)}
+.fit .meter{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.fit .meter i{height:16px;border-radius:3px;background:var(--line)}.fit .meter i.f{background:#0f2747}
+:root[data-theme=dark] .fit .meter i.f{background:#7aa0d6}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .fit .meter i.f{background:#7aa0d6}}
+.fit .why{grid-column:1/-1;font-size:15px;margin:0}
+@media(max-width:600px){.fit .row{grid-template-columns:minmax(0,1fr)}}
+.pill{display:inline-block;padding:3px 10px;border-radius:99px;font-size:13px;font-weight:700;white-space:nowrap}
+.pill.ok{background:#d8efe0;color:#1d5a35}.pill.q{background:#f6ebc8;color:#6b5306}.pill.no{background:#f6d9d5;color:#8a2a20}
+.legend{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.gate td:first-child,.paths td:first-child{white-space:normal}
+.paths .pill{white-space:normal}.paths td:nth-child(2){min-width:16em}
+.swot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:700px){.swot{grid-template-columns:minmax(0,1fr)}}
+.sw{border-radius:14px;padding:18px 20px;color:#14181f}
+.sw h3{font-size:22px}.sw ul{margin:0;padding-left:1.2em}
+.sw.s{background:#d8efe0}.sw.w{background:#f6d9d5}.sw.o{background:#dbe6f6}.sw.t{background:#f6ebc8}
+.pestel{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:12px}
+.pestel>div{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 16px 44px 72px}
+.pestel>div>b{position:absolute;left:16px;top:16px;width:42px;height:42px;border-radius:10px;background:#0f2747;color:#f0c94a;font:800 22px/42px Archivo,sans-serif;text-align:center}
+.pestel ul{margin:0;padding-left:1.1em;font-size:15px}
+.impact{position:absolute;left:72px;bottom:12px;font-size:13px;font-weight:700}
+.impact.up{color:#2f7d4f}.impact.mid{color:var(--gold)}.impact.down{color:#c0463a}
+.canvas{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px}
+.canvas .c{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14.5px}
+.canvas .c h3{font-size:16px;color:#0f2747}
+:root[data-theme=dark] .canvas .c h3{color:#9fbbe6}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .canvas .c h3{color:#9fbbe6}}
+.canvas ul{margin:0;padding-left:1.1em}
+.kp{grid-column:1/3;grid-row:1/3}.ka{grid-column:3/5;grid-row:1}.kr{grid-column:3/5;grid-row:2}.vp{grid-column:5/7;grid-row:1/3;background:#0f2747!important;color:#eef2f8}.vp h3{color:#f0c94a!important}
+.cr{grid-column:7/9;grid-row:1}.ch{grid-column:7/9;grid-row:2}.cs{grid-column:9/11;grid-row:1/3}.co{grid-column:1/6;grid-row:3}.rs{grid-column:6/11;grid-row:3}
+@media(max-width:900px){.canvas{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.canvas .c{grid-column:auto;grid-row:auto}.vp{grid-column:1/-1!important}}
+@media(max-width:520px){.canvas{grid-template-columns:minmax(0,1fr)}}
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:14px}
+.phases>div{background:var(--card);border:1px solid var(--line);border-top:5px solid #0f2747;border-radius:12px;padding:18px}
+.phases>div:nth-child(2){border-top-color:#c9a227}.phases>div:nth-child(3){border-top-color:#2f7d4f}
+.phases span{font-size:13px;font-weight:700;color:var(--mute)}.phases ul{margin:0;padding-left:1.2em}
+.gantt{display:grid;min-width:760px;font-size:13px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
+.gantt>div{border-bottom:1px solid var(--line);min-height:34px;display:flex;align-items:center}
+.gantt .gl{padding:6px 10px;font-size:14px;background:var(--card);position:sticky;left:0;z-index:1;border-right:1px solid var(--line)}
+.gantt .gh{justify-content:center;font-weight:700;color:var(--mute);font-size:12px;background:var(--khaki)}
+.gantt .gh.we{opacity:.6}
+.gantt .gb{margin:0 1px;height:18px;min-height:0!important;align-self:center;border-radius:5px;background:#0f2747;color:#fff;font-size:12px;padding:0 6px;border-bottom:0;min-height:20px;white-space:nowrap;overflow:hidden}
+.gantt .gb.k{background:#c9a227;color:#10203a}.gantt .gb.p{background:#3f4a1d}
+.gantt .gm{align-self:center;min-height:0!important;justify-content:center;color:#a3342a;font-size:18px;border-bottom:0}
+.risks{margin:0;padding-left:1.4em}.risks li{margin:.4em 0}
+.qs li{margin:.5em 0;max-width:75ch}
+nav .kwbtn{background:#0f2747;color:#fff!important;border:2px solid #c9a227;display:flex;align-items:center;gap:8px}
+nav .kwbtn::before{content:"★";color:#f0c94a}
+nav .kwbtn.on,nav .kwbtn:hover{background:#1c3a66}
+nav .grp{display:contents}
+body[data-view=kw] nav .gmain,body[data-view=dx] nav .gmain,body:not([data-view=kw]) nav .gkw,body:not([data-view=dx]) nav .gdx{display:none}
+nav .gdx .back{background:#c9a227;color:#10203a!important}
+nav .gkw .back{background:#c9a227;color:#10203a!important}
+@media(min-width:800px){nav .kwbtn,nav .gkw .back,nav .gdx .back{margin-bottom:8px}nav .kwbtn+.kwbtn{margin-top:-2px}}
+
+.dxhero{background:#0f2747;color:#eef2f8}.dxhero p{color:#d3dcea}
+.dxmeta{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-top:18px}
+.dxmeta label{display:grid;gap:4px;font-size:14px;color:#d3dcea}
+.dxmeta input{font:16px Inter,sans-serif;padding:10px 12px;border-radius:8px;border:1px solid #4a6390;background:#162f55;color:#fff;min-width:min(320px,80vw)}
+.dxbtn{min-height:44px;padding:10px 16px;border-radius:999px;border:2px solid #c9a227;background:transparent;color:inherit;font:600 15px Inter,sans-serif;cursor:pointer}
+.dxbtn:hover,.dxbtn:focus-visible{background:#c9a227;color:#10203a;outline:none}
+.scale{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:#d3dcea;margin-top:14px}
+.scale b{color:#f0c94a}
+.dom{margin-top:30px}
+.dom>h3{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline;font-size:22px;border-bottom:3px solid #0f2747;padding-bottom:6px}
+:root[data-theme=dark] .dom>h3{border-color:#7aa0d6}
+.dom>h3 small{font:600 14px Inter,sans-serif;color:var(--mute)}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:12px;margin-top:12px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:10px;align-content:start}
+.q.done{border-color:#0f2747;box-shadow:inset 4px 0 0 #0f2747}
+:root[data-theme=dark] .q.done{border-color:#7aa0d6;box-shadow:inset 4px 0 0 #7aa0d6}
+.qh{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start}
+.qn{width:34px;height:34px;border-radius:50%;background:#0f2747;color:#fff;font:800 15px/34px Archivo,sans-serif;text-align:center}
+.qh b{display:block;font-family:Archivo,sans-serif;font-size:16px}
+.qh p{margin:2px 0 0;font-size:15px}
+.ctl{display:grid;gap:6px}
+.ctl span{font-size:13px;font-weight:600;color:var(--mute)}
+.seg{display:flex;gap:4px;flex-wrap:wrap}
+.seg button{flex:1 1 0;min-width:44px;min-height:40px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;font:700 15px Inter,sans-serif;cursor:pointer}
+.seg.rel button{font-size:13px;font-weight:600;min-width:90px}
+.seg button:focus-visible{outline:3px solid #c9a227;outline-offset:1px}
+.seg button[aria-pressed=true]{background:#0f2747;color:#fff;border-color:#0f2747}
+.seg.rel button[aria-pressed=true]{background:#c9a227;color:#10203a;border-color:#c9a227}
+.dxsum{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px}
+.dxsum>div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.dxsum b{display:block;font:800 clamp(26px,3vw,34px)/1.1 Archivo,sans-serif;white-space:nowrap}
+.dxsum span{font-size:14px;color:var(--mute)}
+.dbar{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr) 4.5em;gap:10px;align-items:center;margin:8px 0;font-size:15px}
+.dbar i{display:block;height:20px;border-radius:4px;background:var(--line);position:relative;overflow:hidden}
+.dbar i em{position:absolute;inset:0 auto 0 0;background:#0f2747;border-radius:4px}
+:root[data-theme=dark] .dbar i em{background:#7aa0d6}
+.dbar span{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:560px){.dbar{grid-template-columns:minmax(0,1fr) 4.5em}.dbar i{grid-column:1/-1;grid-row:2}}
+.mx{display:grid;grid-template-columns:5.5em repeat(3,minmax(0,1fr));gap:4px;margin-top:12px}
+.mx .h{font:700 14px Inter,sans-serif;text-align:center;padding:8px 4px;color:var(--mute)}
+.mx .rl{display:flex;flex-direction:column;justify-content:center;align-items:center;font:800 20px Archivo,sans-serif}
+.mx .rl small{font:600 11px Inter,sans-serif;color:var(--mute);text-align:center}
+.mx .cell{min-height:78px;border-radius:8px;padding:8px;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start;position:relative}
+.mx .cell::after{content:attr(data-z);position:absolute;right:8px;bottom:6px;font-size:11px;font-weight:700;opacity:.75}
+.z1{background:#f3c9c3;color:#7a1f16}.z2{background:#f6e2b3;color:#6b4c00}.z3{background:#d6ead9;color:#1d5a35}.z4{background:#e4e6ea;color:#4a5160}
+.dot{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:800 14px Archivo,sans-serif;color:#fff;background:#0f2747;cursor:default;border:2px solid #fff}
+.z1 .dot{background:#a3342a}.z2 .dot{background:#9a6b00}.z3 .dot{background:#2f7d4f}.z4 .dot{background:#6a7282}
+.mxwrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:900px){.mxwrap{grid-template-columns:minmax(0,1fr)}}
+.axis{font-size:13px;color:var(--mute);margin-top:8px}
+.plist{margin:0;padding:0;list-style:none;counter-reset:none}
+.plist li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.plist .tag2{font-size:12px;font-weight:700;padding:3px 8px;border-radius:99px;white-space:nowrap}
+.empty{padding:16px;border:2px dashed var(--line);border-radius:12px;color:var(--mute)}
+.pend{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px;font-size:14px;color:var(--mute)}
+.pend .dot{width:28px;height:28px;font-size:12px;background:#b9bfca}
+
+body.locked>*:not(#gate){display:none!important}
+body.locked{padding-left:0!important;overflow:hidden}
+#gate{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:24px;background:radial-gradient(120% 90% at 20% 10%,#1d3e6e 0%,#0f2747 55%,#091a32 100%);color:#eef2f8;overflow:auto}
+body:not(.locked) #gate{display:none}
+.gcard{width:min(460px,100%);text-align:center;display:grid;gap:18px;justify-items:center}
+.gcard img{width:min(300px,80%);height:auto;border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.gcard h1{font-size:clamp(28px,5vw,40px);margin:6px 0 0;color:#fff}
+.gcard p{margin:0;color:#c9d4e6;font-size:16px}
+.gline{width:80px;height:3px;background:#c9a227;border-radius:2px}
+.gform{display:grid;gap:10px;width:100%;margin-top:6px}
+.gform label{font-size:14px;color:#c9d4e6;text-align:left}
+.gform input{font:16px Inter,sans-serif;padding:14px 16px;border-radius:10px;border:1px solid #4a6390;background:#0b1f3b;color:#fff;width:100%}
+.gform input:focus-visible{outline:3px solid #c9a227;outline-offset:1px}
+.gform button{min-height:48px;border:0;border-radius:999px;background:#c9a227;color:#10203a;font:700 16px Inter,sans-serif;cursor:pointer}
+.gform button:hover,.gform button:focus-visible{background:#e0b93a;outline:3px solid #fff;outline-offset:2px}
+.gerr{min-height:1.4em;color:#ffb3a6;font-size:14px;margin:0}
+.gfoot{font-size:13px;color:#8fa1bf}
+@media(prefers-reduced-motion:no-preference){.gcard{animation:gin .6s ease-out}@keyframes gin{from{opacity:0;transform:translateY(12px)}}}
+.dxfields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;width:100%}
+.dxfields input{min-width:0!important;width:100%}
+.dxbtn.dark3{border-color:#0f2747;color:var(--ink)}.dxbtn.dark3:hover,.dxbtn.dark3:focus-visible{background:#0f2747;color:#fff}
+.recs{display:grid;gap:10px}
+.rec{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.rec b{display:block;font-family:Archivo,sans-serif}.rec p{margin:4px 0 0;font-size:15px}
+#printarea{display:none}
+@media print{body,body.locked{padding:0!important;background:#fff!important;color:#000}body>*:not(#printarea){display:none!important}#printarea{display:block!important}}
 .pickrow{font:700 16px/1.3 Archivo,sans-serif;margin:16px 0 10px}
 </style></head>
-<body>
+<body class="locked">
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gtitle">
+<div class="gcard">
+<img src="data:image/png;base64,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" alt="KWAKU-Rediscovered logo">
+<div class="gline"></div>
+<h1 id="gtitle">Army HR Solutions GEN VI</h1>
+<p>Opportunity briefing, KWAKU strategy analysis and recruiting diagnostic, prepared for KWAKU Rediscovered.</p>
+<form class="gform" id="gform" autocomplete="off">
+<label for="gpw">Password</label>
+<input id="gpw" type="password" autocomplete="current-password" required>
+<button type="submit">Enter</button>
+<p class="gerr" id="gerr" aria-live="polite"></p>
+</form>
+<p class="gfoot">Confidential working document · Veteran-owned · Baltimore, MD</p>
+</div>
+</div>
+<script>
+{const H='0944c74c5604b12b8dabbd7596b2dc2666e48fa437f455b6b1c9e1a4ba8e8258';
+try{if(sessionStorage.getItem('kwaku-ok')===H)document.body.classList.remove('locked')}catch(e){}
+async function sha(t){if(crypto.subtle){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}return ''}
+const f=document.getElementById('gform'),i=document.getElementById('gpw'),er=document.getElementById('gerr');
+if(document.body.classList.contains('locked'))setTimeout(()=>i.focus(),50);
+f.addEventListener('submit',async e=>{e.preventDefault();if(await sha(i.value.trim())===H){try{sessionStorage.setItem('kwaku-ok',H)}catch(x){}document.body.classList.remove('locked');er.textContent='';scrollTo(0,0);document.querySelectorAll('nav a.on').forEach(x=>x.classList.remove('on'))}else{er.textContent='That password is not correct. Try again.';i.select()}});}
+</script>
 
+
+
+<nav class="scroll" aria-label="Sections">
+<span class="navt">HR Solutions GEN VI</span>
+<div class="grp gmain"><a class="kwbtn" href="#kwaku">KWAKU REDISCOVERED</a><a class="kwbtn" href="#diag">KWAKU RECRUITING DIAGNOSTIC</a>
+<a href="#glance">At a glance</a><a href="#work">Task categories</a><a href="#scope">Scope phases</a><a href="#volumes">Proposal structure</a><a href="#eval">Evaluation</a><a href="#gate">Experience gate</a><a href="#matrix">Scoring matrix</a><a href="#staff">Management and staffing</a><a href="#pp">Past performance</a><a href="#team">Teaming</a><a href="#flags">Red flags</a><a href="#dates">Key dates</a><a href="#plan">Four-week plan</a><a href="#hours">Effort</a><a href="#after">After award</a><a href="#who">Who should look</a><a href="#next">Checklist</a><a href="#raf">Part 2: Ready, Aim, Fire</a><a href="#offer">Consultant's offer</a>
+</div>
+<div class="grp gdx"><a class="back" href="#main">← Main summary</a><a href="#diag">Overview</a><a href="#dx-d1">Attracting talent</a><a href="#dx-d2">Candidate selection</a><a href="#dx-d3">Talent management</a><a href="#dx-d4">Management and organization</a><a href="#dx-results">Scores</a><a href="#dx-matrix">Priority matrix</a></div>
+<div class="grp gkw"><a class="back" href="#main">← Main summary</a><a href="#kwaku">Overview</a><a href="#kw-verdict">Bottom line</a><a href="#kw-profile">KWAKU at a glance</a><a href="#kw-fit">Category fit</a><a href="#kw-gate">Gate readiness</a><a href="#kw-sw">Strengths and weaknesses</a><a href="#kw-swot">SWOT</a><a href="#kw-pestel">PESTEL</a><a href="#kw-canvas">Business Model Canvas</a><a href="#kw-paths">Ways to take part</a><a href="#kw-strategy">Strategy</a><a href="#kw-gantt">Gantt charts</a><a href="#kw-risk">Risk map</a><a href="#kw-kpi">What to measure</a><a href="#kw-next">Questions this week</a></div>
+</nav>
+<div id="mainview">
+<span id="main"></span>
 <header class="band hero">
 <div class="wrap">
 <h1>Army HR Solutions GEN VI: one proposal gets you on a ten-year list, but only if your past contracts pass the experience gate</h1>
@@ -185,9 +395,7 @@ h2+.sub{margin-top:-4px}
 </div>
 </header>
 
-<nav class="scroll" aria-label="Sections">
-<a href="#glance">At a glance</a><a href="#work">Task categories</a><a href="#scope">Scope phases</a><a href="#volumes">Proposal structure</a><a href="#eval">Evaluation</a><a href="#gate">Experience gate</a><a href="#matrix">Scoring matrix</a><a href="#staff">Management and staffing</a><a href="#pp">Past performance</a><a href="#team">Teaming</a><a href="#flags">Red flags</a><a href="#dates">Key dates</a><a href="#plan">Four-week plan</a><a href="#hours">Effort</a><a href="#after">After award</a><a href="#who">Who should look</a><a href="#next">Checklist</a>
-</nav>
+
 
 <section class="band" id="glance">
 <div class="wrap">
@@ -505,9 +713,364 @@ h2+.sub{margin-top:-4px}
 </div>
 </section>
 
+
+<section class="band alt" id="raf">
+<div class="wrap">
+<h2>Part 2: Ready, Aim, Fire, a framework for winning contracts consistently</h2>
+<p>The second half of the webinar was general advice for newer contractors, not specific to this contract. Its point: a seat on a contract like this one only pays off if buyers can find you, you chase the right work and you execute with discipline.</p>
+<div class="grid2">
+<div class="card"><h3>Why most contractors struggle</h3><ul><li>SAM.gov noise and information overload</li><li>Wrong NAICS and PSC codes limiting visibility</li><li>Weak capability statements that don't convert</li><li>Chasing opportunities that aren't the right fit</li><li>Spending 20+ hours a week searching manually</li></ul><p style="margin:.6em 0 0">Result: wasted time, missed opportunities and inconsistent revenue.</p></div>
+<div class="card"><h3>Top five contractor failure points</h3><p class="note" style="margin:0">Share of contractors affected, read approximately from the slide's chart, which gave no source.</p>
+<div class="bars">
+<div>Poor positioning<i style="width:97%"></i><span>~78%</span></div>
+<div>Wrong opportunities<i style="width:81%"></i><span>~65%</span></div>
+<div>Weak proposals<i style="width:72%"></i><span>~58%</span></div>
+<div>No system<i style="width:65%"></i><span>~52%</span></div>
+<div>Manual processes<i style="width:59%"></i><span>~47%</span></div>
+</div></div>
+</div>
+
+<div class="raf" style="margin-top:36px">
+<svg viewBox="0 0 260 230" role="img" aria-label="Ready, Aim, Fire triangle with Ready highlighted"><g stroke="var(--bg)" stroke-width="3">
+<path d="M130 10 L183 105 L130 140 L77 105 Z" fill="#c9771a"/><path d="M77 105 L130 140 L130 220 L10 220 Z" fill="#3f4a1d"/><path d="M183 105 L250 220 L130 220 L130 140 Z" fill="#3f4a1d"/></g>
+<g font-family="Archivo,sans-serif" font-weight="800" font-size="17" fill="#fff" text-anchor="middle"><text x="130" y="95">READY</text><text x="85" y="192">AIM</text><text x="175" y="192">FIRE</text></g></svg>
+<div><h3>Ready: before you can win, you must be found</h3>
+<p>Buyers search by code and keyword. If they can't find you, nothing else matters. The three foundations:</p>
+<div class="grid3">
+<div class="card"><h3>1. SAM.gov registration</h3><ul><li>Status “Active”, with the correct UEI and CAGE</li><li>Primary and secondary NAICS codes that match what you sell</li><li>PSC codes chosen deliberately, not left blank</li><li>Points of contact who can act as portal administrators</li><li>Disaster response registry and small business flags checked</li></ul></div>
+<div class="card"><h3>2. SBA Small Business Search profile</h3><p style="margin:0">Formerly DSBS. Contracting officers and primes search it by keyword, NAICS and certification. Write a strong capabilities narrative, add strategic keywords, link your capability statement and list your full set of services.</p></div>
+<div class="card"><h3>3. Capability statement</h3><ul><li>Professional design: clean type, consistent colour, white space</li><li>Clear value proposition: what you do, for whom, and why you're the lower-risk choice</li><li>Corporate data: UEI, CAGE, NAICS, PSC, certifications and a real contact</li><li>Past performance: named clients, dates, values, differentiators</li></ul></div>
+</div></div>
+</div>
+
+<div class="raf" style="margin-top:36px">
+<svg viewBox="0 0 260 230" role="img" aria-label="Ready, Aim, Fire triangle with Aim highlighted"><g stroke="var(--bg)" stroke-width="3">
+<path d="M130 10 L183 105 L130 140 L77 105 Z" fill="#3f4a1d"/><path d="M77 105 L130 140 L130 220 L10 220 Z" fill="#c9771a"/><path d="M183 105 L250 220 L130 220 L130 140 Z" fill="#3f4a1d"/></g>
+<g font-family="Archivo,sans-serif" font-weight="800" font-size="17" fill="#fff" text-anchor="middle"><text x="130" y="95">READY</text><text x="85" y="192">AIM</text><text x="175" y="192">FIRE</text></g></svg>
+<div><h3>Aim: stop chasing everything, target what you can win</h3>
+<p>Time and resources are finite. The suggested targeting ladder, from foundation to major wins:</p>
+<div class="ladder">
+<div><b>SLED (state, local, education)</b><em>Foundation</em><small>Building a track record</small></div>
+<div><b>Micro-purchases</b><em>Under $15K</em><small>Quick wins and relationships</small></div>
+<div><b>Simplified acquisition</b><em>$15K – $350K</em><small>The low-competition sweet spot</small></div>
+<div><b>Teaming opportunities</b><em>With primes</em><small>Faster market entry</small></div>
+<div style="border:2px solid var(--gold)"><b>Major contracts and vehicles</b><em>Over $350K</em><small>High-value, strategic wins, earned by the foundation above. HR Solutions GEN VI is in this tier.</small></div>
+</div>
+<p style="margin-top:14px"><strong>Market intelligence</strong> turns guesswork into strategy: agency spending patterns, past awards, upcoming recompetes and budgets; competitor win rates, vehicles, locations and partners; and a database of decision makers, contracting officers, program managers and technical leads. Rule of thumb: put 80% of your effort on the 20% of opportunities the data says you can win.</p>
+</div>
+</div>
+
+<div class="raf" style="margin-top:36px">
+<svg viewBox="0 0 260 230" role="img" aria-label="Ready, Aim, Fire triangle with Fire highlighted"><g stroke="var(--bg)" stroke-width="3">
+<path d="M130 10 L183 105 L130 140 L77 105 Z" fill="#3f4a1d"/><path d="M77 105 L130 140 L130 220 L10 220 Z" fill="#3f4a1d"/><path d="M183 105 L250 220 L130 220 L130 140 Z" fill="#c9771a"/></g>
+<g font-family="Archivo,sans-serif" font-weight="800" font-size="17" fill="#fff" text-anchor="middle"><text x="130" y="95">READY</text><text x="85" y="192">AIM</text><text x="175" y="192">FIRE</text></g></svg>
+<div><h3>Fire: execution separates winners from wishers</h3>
+<p>Two parts: a go/no-go decision, then a quick reaction breakdown. Win the right opportunities with excellent execution, not every opportunity with mediocre effort.</p>
+<h3>1. Go/no-go decision</h3>
+<p>First filter: is this worth reading more closely? Second filter: is it a 90%+ match for us?</p>
+<div class="grid3">
+<div class="card" style="border-top:5px solid #2f7d4f"><h3 style="color:#2f7d4f">Go</h3><ul><li>Strong capability match</li><li>Competitive advantage</li><li>Reasonable win probability</li><li>Adequate resources</li></ul></div>
+<div class="card" style="border-top:5px solid #a3342a"><h3 style="color:#c0463a">No-go</h3><ul><li>Weak technical fit</li><li>Incumbent advantage</li><li>Price-focused RFP</li><li>Resource constraints</li></ul></div>
+<div class="card" style="border-top:5px solid var(--gold)"><h3 style="color:var(--gold)">Maybe</h3><ul><li>Strategic value</li><li>Partnership opportunity</li><li>Learning experience</li><li>Market entry</li></ul></div>
+</div>
+<h3 style="margin-top:22px">2. Quick reaction breakdown: assess an opportunity in 30 minutes or less</h3>
+<p>The consultant claims a 10 to 15 page breakdown of a solicitation lets you respond in days, not weeks, and cuts development time by 80%.</p>
+<div class="grid3">
+<div class="card"><h3>Requirements check</h3><ul><li>NAICS code match</li><li>Size standard eligible</li><li>Geographic location</li><li>Security clearance</li><li>Minimum experience</li></ul></div>
+<div class="card"><h3>Red flags</h3><ul><li>Incumbent advantage</li><li>Unrealistic timeline</li><li>Price-focused evaluation</li><li>Sole-source indicators</li><li>Unusual requirements</li></ul></div>
+<div class="card dark"><h3>Effort estimate (slide example)</h3><ul><li>Proposal hours: 36</li><li>Pursuit cost: $4,000</li><li>Team size: 3 people</li><li>Timeline: 3 weeks</li><li>Win probability: 35%</li></ul></div>
+</div>
+<p class="note" style="margin-top:10px">Example outputs shown: a requirements matrix listing each eligibility item with its source section, and a response plan with optimistic, realistic and pessimistic hours per task. The HRS GEN VI analysis summarized on this page is one of these breakdowns.</p>
+</div>
+</div>
+
+<div style="margin-top:40px">
+<h3>Why it matters: smart decisions mean higher win rates</h3>
+<div class="tests" style="grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))">
+<div style="border-top-color:var(--mute)"><b>5–10%</b><span>typical win rate when chasing everything (scattershot)</span></div>
+<div><b>20–40%</b><span>achievable win rate with smart targeting (strategic)</span></div>
+</div>
+<p class="note">Figures as claimed on the slide, with no source given.</p>
+</div>
+
+<div class="grid2" style="margin-top:28px">
+<div class="card"><h3>What does your strategic plan look like?</h3><ol style="margin:.3em 0 0;padding-left:1.3em">
+<li><strong>Goal:</strong> how many dollars do you need to capture?</li>
+<li><strong>Timeline:</strong> how fast do you need those wins?</li>
+<li><strong>Target:</strong> where will they come from: SLED, simplified acquisition, an SBIR topic?</li>
+<li><strong>What it takes:</strong> what help do you need to reach the next stage of growth?</li></ol></div>
+<div class="card"><h3>Three actions to take today</h3><ol style="margin:.3em 0 0;padding-left:1.3em">
+<li><strong>Audit your foundation.</strong> Review your SAM registration, SBA profile and capability statement. If this Army contract is a fit, screen your Qualifying Contracts and send PPQs this week.</li>
+<li><strong>Set up monitoring.</strong> Start tracking opportunities and write down your go/no-go criteria.</li>
+<li><strong>Book a strategy call.</strong> The consultant offers a free one-on-one on market positioning.</li></ol></div>
+</div>
+
+<h3 style="margin-top:28px">Four-step implementation roadmap</h3>
+<figure class="diag">
+<svg viewBox="0 0 1000 150" role="img" aria-label="Roadmap: 1 foundation setup, 2 market intelligence, 3 decision framework, 4 execute and optimize.">
+<defs><marker id="a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+<g font-family="Inter,sans-serif" text-anchor="middle" fill="currentColor">
+<rect x="10" y="20" width="210" height="110" rx="12" fill="none" stroke="currentColor"/><text x="115" y="60" font-size="16" font-weight="700">1. Foundation setup</text><text x="115" y="86" font-size="13">SAM, SBA profile,</text><text x="115" y="104" font-size="13">capability statement</text>
+<rect x="265" y="20" width="210" height="110" rx="12" fill="none" stroke="currentColor"/><text x="370" y="60" font-size="16" font-weight="700">2. Market intelligence</text><text x="370" y="86" font-size="13">Data dashboards and</text><text x="370" y="104" font-size="13">opportunity monitoring</text>
+<rect x="520" y="20" width="210" height="110" rx="12" fill="none" stroke="currentColor"/><text x="625" y="60" font-size="16" font-weight="700">3. Decision framework</text><text x="625" y="86" font-size="13">Go/no-go criteria and</text><text x="625" y="104" font-size="13">quick reaction breakdowns</text>
+<rect x="775" y="20" width="215" height="110" rx="12" fill="#b8860b"/><text x="882" y="60" font-size="16" font-weight="800" fill="#16180f">4. Execute, optimize</text><text x="882" y="86" font-size="13" fill="#16180f">Pursue SLED and federal,</text><text x="882" y="104" font-size="13" fill="#16180f">track and improve</text>
+</g>
+<g stroke="currentColor" stroke-width="2" fill="none" marker-end="url(#a5)"><line x1="222" y1="75" x2="260" y2="75"/><line x1="477" y1="75" x2="515" y2="75"/><line x1="732" y1="75" x2="770" y2="75"/></g>
+</svg>
+<figcaption>In step 1, also confirm your socioeconomic status and size standard while your SAM registration is fresh.</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="band" id="offer">
+<div class="wrap">
+<h2>The consultant's paid offer</h2>
+<p class="note">For reference only. This is what the webinar host sells; it is not part of the Army solicitation and nothing on this page endorses it. Prices are as shown on the slides.</p>
+<div class="offer">
+<div class="grid2">
+<div><h3>Government Readiness Package · $2,997</h3><p>One-time fee, listed as $3,497 before a $500 webinar discount. No ongoing commitment. Includes:</p><ul>
+<li>SAM.gov business entity registration handled for you, with code research and alignment</li><li>SBA profile: narrative, keywords and uploads</li><li>One-page federal capability statement</li><li>Capabilities briefing deck</li><li>Solicitation response template</li><li>Federal brand asset kit (deck, cards, letterhead, email signature)</li></ul></div>
+<div><h3>Readiness Package + Website · $4,797</h3><p>Listed as $5,297 before the $500 discount. Everything above, plus a government contracting website with appointment scheduling and professional email.</p>
+<h3 style="margin-top:16px">Bonuses in both</h3><ul><li>A 1-hour coaching session with a partner consultant described as a retired senior federal procurement official (valued at $500)</li><li>First month of a “Contract Recon Dashboard” free (valued at $500), then optional month to month, cancel anytime. It filters federal, state and local bid boards to your codes, sends daily high-match alerts, and includes profile setup and up to two one-on-one opportunity evaluation sessions a month with an advisor.</li></ul>
+<p class="note">Example of the monitoring output: the slides showed a forwarded opportunity-analysis email sent to another client. It lists matching federal and state opportunities by deadline in a table (NAICS, PSC, keywords, focus), then gives each one a one-page breakdown: notice type, agency, codes, deadline, estimated value, place of performance, set-aside, scope of work, and how well the client's profile fits.</p>
+<p class="note">The webinar also offered a separate review service before January 5: QC screening, matrix and PDF citation check, and compliance review. The slides showed about ten sample capability statements from other companies as design examples.</p></div>
+</div>
+</div>
+</div>
+</section>
 <footer class="band">
-<div class="wrap"><p class="note">Unofficial summary. Sources: the webinar registration notice for the Virtual Pre-Proposal Conference, and screenshots of a consultant's webinar deck and solicitation analysis on HRS GEN VI RMAS, which cite Solicitation W519TC27RA015, Attachment 0001 (PWS), Attachment 0002 (Section L), Attachment 0003 (Section M) and the RFP notice. Always confirm every rule against the official solicitation package on SAM.gov and PIEE.</p></div>
+<div class="wrap"><p class="note">Unofficial summary. Sources: the webinar registration notice for the Virtual Pre-Proposal Conference, and screenshots of a consultant's webinar deck and solicitation analysis on HRS GEN VI RMAS, which cite Solicitation W519TC27RA015, Attachment 0001 (PWS), Attachment 0002 (Section L), Attachment 0003 (Section M) and the RFP notice. Part 2 and the offer section summarize the consultant's general advice and sales material. Always confirm every rule against the official solicitation package on SAM.gov and PIEE.</p></div>
 </footer>
+</div>
+<div id="kwview" class="kw" hidden>
+<header class="band kwhero" id="kwaku">
+<div class="wrap">
+<div class="kwtop"><img src="data:image/png;base64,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" alt="KWAKU-Rediscovered logo" class="kwlogo"><a class="backbtn" href="#main">← Back to the main summary</a></div>
+<h1>KWAKU Rediscovered and HR Solutions GEN VI: don't bid alone on January 5. Join a team, then grow into a seat.</h1>
+<p class="lede">An in-depth look at how KWAKU Rediscovered, LLC, a veteran-owned research, leadership and organizational development firm in Baltimore, could take part in the Army's $1.52B recruiting, HR and administrative support IDIQ. It's based on the program rules in the main summary and on what kwaku-rediscovered.com shows publicly.</p>
+<div class="figs kwfigs">
+<div><b>Low</b><span>odds as a solo prime by Jan 5</span></div>
+<div><b>Medium</b><span>odds as a Major Subcontractor on a team</span></div>
+<div><b>3 of 5</b><span>task categories with a strong content fit</span></div>
+<div><b>25 days</b><span>from today (Dec 11) to the deadline</span></div>
+</div>
+<p class="note kwnote">This is an outside view built from public information. Items marked “to verify” depend on KWAKU's own records (past contracts, revenue, SAM.gov status), which the website doesn't show.</p>
+</div>
+</header>
+
+<section class="band" id="kw-verdict">
+<div class="wrap">
+<h2>The bottom line</h2>
+<div class="grid2">
+<div class="card kwcard"><h3>What the website shows</h3><p style="margin:0">KWAKU brings rare leadership depth: an Army veteran founder with a Harvard Ph.D. in Government, several university presidencies, accreditation experience, a Veteran-Owned Small Business status, and research, facilitation and coaching services. That content lines up well with three elective task categories (training and facilitation, program and data analysis, and special programs such as recognition events).</p></div>
+<div class="card kwcard"><h3>What the program demands</h3><p style="margin:0">To win a seat as prime, the Corporate Experience gate needs at least two prime federal-style contracts with official documents, one of them in Recruiting and Retention, $1M of work in a single 12-month period, and three locations at once. The website shows none of that track record, so a solo prime bid is very likely to fail the gate before anything else is read.</p></div>
+</div>
+<div class="bg"><p style="margin:0"><strong>Recommendation.</strong> Use the 25 days left to join one or two prime teams as a <em>Major Subcontractor</em> for an elective category, if KWAKU has at least one contract that passes the Qualifying Contract tests. If it doesn't, skip the January 5 deadline and run a 12 to 24 month plan: subcontract on task orders after award, build documented past performance, and be ready for an on-ramp.</p></div>
+</div>
+</section>
+
+<section class="band alt" id="kw-profile">
+<div class="wrap">
+<h2>KWAKU at a glance</h2>
+<div class="grid3">
+<div class="card"><h3>Who they are</h3><ul><li>Kwaku Rediscovered, LLC, Baltimore, Maryland</li><li>Veteran-Owned Small Business (VOSB), certified per the site</li><li>“Community-connected research and strategic intelligence”</li><li>Founder and Principal Scholar: U.S. Army veteran, Ph.D. in Government (Harvard), more than three decades of executive leadership</li></ul></div>
+<div class="card"><h3>What they offer</h3><ul><li>Commissioned research, trend and baseline mapping, workforce landscape studies</li><li>Frontline employee listening sessions, belonging and retention studies</li><li>Policy evaluation, organizational assessment</li><li>Executive and group coaching, retreats, strategic facilitation</li><li>Keynotes, panels, leadership salons, convenings</li><li>Five-stage method: Listen, Understand, Interpret, Act, Measure</li></ul></div>
+<div class="card"><h3>Who they serve</h3><ul><li>Companies, universities, foundations, government agencies, community groups</li><li>Research focus includes veterans, military-connected and nontraditional learners</li><li>Leadership work with CEOs, university presidents and boards</li></ul>
+<p class="note" style="margin:.6em 0 0">Not shown on the site (to verify): founding year, staff size, NAICS codes, named clients, federal contracts, annual revenue.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="kw-fit">
+<div class="wrap">
+<h2>Fit against the five task categories</h2>
+<p>How closely KWAKU's published services match each category's work. Scores are our judgment from the website (0 to 5), not an Army rating.</p>
+<div class="fit" id="fitbars"></div>
+<p class="note">Remember the rule: every offeror needs a Recruiting and Retention contract plus exactly two electives. KWAKU's weakest fit is the one category that is mandatory, which is why teaming is the natural route.</p>
+</div>
+</section>
+
+<section class="band alt" id="kw-gate">
+<div class="wrap">
+<h2>Readiness against the Corporate Experience gate</h2>
+<p>Each test from the solicitation, with KWAKU's likely status based on public information.</p>
+<div class="scroll"><table class="stack gate">
+<thead><tr><th>Test</th><th>What it requires</th><th>KWAKU status</th></tr></thead>
+<tbody id="gatebody"></tbody></table></div>
+<div class="legend"><span class="pill ok">Likely met</span><span class="pill q">To verify</span><span class="pill no">Likely gap</span></div>
+</div>
+</section>
+
+<section class="band" id="kw-sw">
+<div class="wrap">
+<h2>Key strengths and weaknesses</h2>
+<div class="grid2">
+<div class="card" style="border-top:5px solid #2f7d4f"><h3>Strengths</h3><ul>
+<li><strong>Founder credibility.</strong> Army veteran with a Harvard Ph.D., past university president and accreditation commissioner. Strong candidate on paper for Contract Manager (confirm a Ph.D. satisfies the “MA or MS” rule).</li>
+<li><strong>Veteran and military-connected focus.</strong> Research on veterans and nontraditional learners matches transition support and counseling.</li>
+<li><strong>Research and evaluation method.</strong> Mixed quantitative and qualitative work fits workforce and market assessments, policy analysis and data analysis.</li>
+<li><strong>Facilitation and events.</strong> Retreats, salons, keynotes and convenings match facilitation, outreach, protocol and ceremonies.</li>
+<li><strong>VOSB status.</strong> Helps large and small primes meet their subcontracting goals.</li>
+<li><strong>Retention and belonging expertise.</strong> Listening sessions and retention studies speak to the “retention” half of the mandatory category.</li></ul></div>
+<div class="card" style="border-top:5px solid #a3342a"><h3>Weaknesses</h3><ul>
+<li><strong>No visible federal past performance.</strong> No contracts, CPARS or named clients on the site.</li>
+<li><strong>Scale.</strong> Looks like a founder-led boutique. Hard to show $1M in 12 months and three simultaneous locations.</li>
+<li><strong>No direct recruiting operations.</strong> The mandatory category needs applicant tracking, recruiter credentialing and transition processing at scale.</li>
+<li><strong>Staffing bench.</strong> GEN VI orders can need surge, 24-hour and overseas staffing. There's no sign of a recruiting or staffing pipeline.</li>
+<li><strong>Brand positioning.</strong> The site speaks to universities, foundations and CEOs, not to contracting officers. No NAICS, PSC, UEI or CAGE shown.</li>
+<li><strong>Clearance.</strong> No facility clearance mentioned, which limits SECRET task orders.</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="kw-swot">
+<div class="wrap">
+<h2>SWOT analysis</h2>
+<div class="swot">
+<div class="sw s"><h3>Strengths</h3><ul><li>Veteran founder with elite academic and executive record</li><li>VOSB certification</li><li>Research, evaluation and data method</li><li>Facilitation, coaching, events and speaking</li><li>Veterans and military-connected research focus</li><li>Retention and belonging expertise</li></ul></div>
+<div class="sw w"><h3>Weaknesses</h3><ul><li>No visible federal prime contracts or CPARS</li><li>Small team, no recruiting or staffing engine</li><li>Can't show $1M in 12 months or 3 sites (likely)</li><li>No facility clearance</li><li>Website not set up for government buyers</li><li>Short runway: 25 days to deadline</li></ul></div>
+<div class="sw o"><h3>Opportunities</h3><ul><li>$1.52B shared ceiling over 10 years</li><li>Award to every qualified offeror, so primes need strong teams, not rivals</li><li>Major Subcontractors can supply elective QCs whatever their size</li><li>Multiple teams allowed: join more than one</li><li>On-ramps can add contractors later</li><li>Task-order work in assessments, training, events and transition support</li></ul></div>
+<div class="sw t"><h3>Threats</h3><ul><li>Strict compliance: one error removes the whole proposal</li><li>Large staffing firms dominate recruiting work</li><li>Price competition happens at the task-order level</li><li>The $2,000 minimum means a seat can bring little revenue</li><li>Policy and budget shifts can surge or cut workloads</li><li>Off-ramping for poor performance</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="kw-pestel">
+<div class="wrap">
+<h2>PESTEL analysis</h2>
+<p>The outside forces around this opportunity. Points tied to the solicitation are marked; the rest are general background on federal contracting.</p>
+<div class="pestel">
+<div><b>P</b><h3>Political</h3><ul><li>Department of War (DoD) naming and priorities shape Army HR spending (solicitation)</li><li>Federal small business goals push primes to team with veteran-owned firms (general)</li><li>Recruiting and retention are standing Army priorities, which keeps demand steady (general)</li></ul><span class="impact up">Mostly positive</span></div>
+<div><b>E</b><h3>Economic</h3><ul><li>$1.52B ceiling shared by all awardees; only $2,000 guaranteed (solicitation)</li><li>Price and contract type set per task order: FFP, CPFF or CR (solicitation)</li><li>Pursuit cost of 52 to 105 proposal hours against uncertain revenue (consultant estimate)</li></ul><span class="impact mid">Mixed</span></div>
+<div><b>S</b><h3>Social</h3><ul><li>Recruiting from a shrinking pool of eligible youth is a known Army challenge (general)</li><li>Belonging, retention and transitions between Active, Reserve and Guard are central to the work (solicitation)</li><li>KWAKU's community-connected research fits this social context</li></ul><span class="impact up">Positive for KWAKU</span></div>
+<div><b>T</b><h3>Technological</h3><ul><li>HR systems help desk, IT integration and data analysis are in scope (solicitation)</li><li>The Army may use AI tools to help review proposals (solicitation)</li><li>PIEE-only electronic submission; searchable PDF; no links (solicitation)</li></ul><span class="impact mid">Neutral</span></div>
+<div><b>E</b><h3>Environmental</h3><ul><li>Work at U.S. and overseas sites with travel, 24-hour operations and surge support (solicitation)</li><li>Few direct environmental rules for these services (general)</li></ul><span class="impact mid">Low impact</span></div>
+<div><b>L</b><h3>Legal</h3><ul><li>Revolutionary FAR Overhaul (RFO FAR) rules apply (solicitation)</li><li>Strict compliance items, OCI disclosure, JV and subcontract agreements (solicitation)</li><li>SBA size standard $29M under NAICS 541612; SECRET FCL for some orders (solicitation)</li></ul><span class="impact down">Demanding</span></div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="kw-canvas">
+<div class="wrap">
+<h2>Business Model Canvas for a KWAKU federal practice</h2>
+<p>A proposed model for the business line KWAKU would build to serve Army HR work, not a description of today's business.</p>
+<div class="canvas">
+<div class="c kp"><h3>Key partners</h3><ul><li>Prime contractors bidding GEN VI</li><li>Recruiting and staffing firms (JV or team)</li><li>Universities and research partners</li><li>Veteran service organizations</li><li>Proposal and compliance support</li></ul></div>
+<div class="c ka"><h3>Key activities</h3><ul><li>Workforce and retention assessments</li><li>Program and policy analysis</li><li>Training, facilitation, outreach</li><li>Leadership development and counseling</li><li>Recognition events and protocol</li></ul></div>
+<div class="c kr"><h3>Key resources</h3><ul><li>Founder's credentials and network</li><li>Research method (Listen → Measure)</li><li>VOSB status</li><li>Qualified Contract Manager</li><li>Bench of vetted facilitators</li></ul></div>
+<div class="c vp"><h3>Value proposition</h3><p>Evidence-based insight into why soldiers join, stay and transition, delivered by a veteran-led team that can measure results and facilitate change. A low-risk specialist that strengthens a prime's elective categories.</p></div>
+<div class="c cr"><h3>Customer relationships</h3><ul><li>Trusted subcontractor to primes</li><li>Advisory relationship with Army program offices</li><li>Quality reporting that earns strong CPARS</li></ul></div>
+<div class="c ch"><h3>Channels</h3><ul><li>Prime teaming and subcontract agreements</li><li>SAM.gov and SBA Small Business Search</li><li>Capability statement and briefings</li><li>Industry days and conferences</li></ul></div>
+<div class="c cs"><h3>Customer segments</h3><ul><li>GEN VI prime contractors</li><li>Army recruiting and HR offices (via orders)</li><li>Other DoD and federal agencies</li><li>State and local workforce agencies</li></ul></div>
+<div class="c co"><h3>Cost structure</h3><ul><li>Proposal effort (52 to 105 hours per bid)</li><li>Researchers and facilitators, travel</li><li>Compliance, insurance, accounting systems</li><li>Facility clearance (later)</li></ul></div>
+<div class="c rs"><h3>Revenue streams</h3><ul><li>Subcontract task-order work (FFP or labor-hour style)</li><li>Fixed-price studies and assessments</li><li>Training and event delivery</li><li>Commercial coaching and speaking (keeps cash flow steady)</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="kw-paths">
+<div class="wrap">
+<h2>Four ways to take part, compared</h2>
+<div class="scroll"><table class="stack paths">
+<thead><tr><th>Path</th><th>How it works</th><th>Ready by Jan 5?</th><th>Effort</th><th>Upside</th><th>Verdict</th></tr></thead>
+<tbody>
+<tr><td>A. Solo prime</td><td>KWAKU submits its own proposal and must pass every gate test alone</td><td><span class="pill no">Very unlikely</span></td><td>76+ hours</td><td>Own seat</td><td><span class="pill no">No-go</span></td></tr>
+<tr><td>B. Joint Venture</td><td>New JV with a firm that has Recruiting and Retention past performance; JV needs its own SAM.gov registration and UEI</td><td><span class="pill q">Tight; SAM setup takes time</span></td><td>High</td><td>Shared seat, prime credit</td><td><span class="pill q">Maybe, only with a partner already moving</span></td></tr>
+<tr><td>C. Major Subcontractor</td><td>Tier 1 sub on a prime's team; can supply an elective QC; needs executed subcontract, commitment letter and past performance consent by Jan 5</td><td><span class="pill ok">Feasible</span></td><td>Low to medium</td><td>Work share on orders; experience for later</td><td><span class="pill ok">Go, if KWAKU has one qualifying contract</span></td></tr>
+<tr><td>D. Task-order sub and on-ramp</td><td>After awards, subcontract on individual orders to awardees; build past performance; prepare for an on-ramp</td><td><span class="pill ok">No deadline</span></td><td>Low now</td><td>Steady entry, future seat</td><td><span class="pill ok">Go, in parallel</span></td></tr>
+</tbody></table></div>
+
+<h3 style="margin-top:28px">Decision flow for the next two weeks</h3>
+<figure class="diag">
+<svg viewBox="0 0 1000 420" role="img" aria-label="Decision flow: if KWAKU has a contract that passes the qualifying tests, pursue Major Subcontractor roles; if a prime agrees by December 22, sign agreements and submit through the prime; otherwise and if no qualifying contract, skip the January 5 deadline and follow the task order and on-ramp plan.">
+<defs><marker id="k1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+<g font-family="Inter,sans-serif" text-anchor="middle" fill="currentColor">
+<rect x="20" y="30" width="200" height="70" rx="12" fill="#0f2747"/><text x="120" y="62" font-size="15" font-weight="700" fill="#fff">Start: Dec 11</text><text x="120" y="84" font-size="13" fill="#d9e2f0">Screen past contracts</text>
+<path d="M380 20 L480 65 L380 110 L280 65 Z" fill="none" stroke="#c9a227" stroke-width="2.5"/><text x="380" y="60" font-size="13" font-weight="700">A contract passes</text><text x="380" y="78" font-size="13" font-weight="700">the QC tests?</text>
+<rect x="560" y="30" width="190" height="70" rx="12" fill="none" stroke="currentColor"/><text x="655" y="60" font-size="14" font-weight="700">Contact 5–10 primes</text><text x="655" y="80" font-size="13">offer elective QC</text>
+<path d="M875 20 L975 65 L875 110 L775 65 Z" fill="none" stroke="#c9a227" stroke-width="2.5"/><text x="875" y="60" font-size="13" font-weight="700">Prime commits</text><text x="875" y="78" font-size="13" font-weight="700">by Dec 22?</text>
+<rect x="760" y="190" width="230" height="80" rx="12" fill="#c9a227"/><text x="875" y="222" font-size="14" font-weight="800" fill="#10203a">Sign subcontract, letter,</text><text x="875" y="242" font-size="14" font-weight="800" fill="#10203a">PP consent. Prime submits</text><text x="875" y="260" font-size="12" fill="#10203a">by Jan 5, 4 PM CST</text>
+<rect x="280" y="190" width="300" height="80" rx="12" fill="none" stroke="currentColor" stroke-dasharray="5 5"/><text x="430" y="222" font-size="14" font-weight="700">Skip Jan 5 as a bidder</text><text x="430" y="244" font-size="13">Follow the task-order and on-ramp plan</text>
+<rect x="280" y="320" width="710" height="70" rx="12" fill="none" stroke="currentColor"/><text x="635" y="350" font-size="14" font-weight="700">Either way: fix SAM.gov codes, government-facing capability statement, VOSB listing</text><text x="635" y="372" font-size="13">and line up as a subcontractor to awardees for the first task orders</text>
+</g>
+<g stroke="currentColor" stroke-width="2" fill="none" marker-end="url(#k1)"><line x1="222" y1="65" x2="276" y2="65"/><line x1="482" y1="65" x2="555" y2="65"/><line x1="752" y1="65" x2="771" y2="65"/><line x1="875" y1="112" x2="875" y2="185"/><line x1="380" y1="112" x2="380" y2="185"/><path d="M800 90 C 700 150, 650 170, 584 215"/><line x1="430" y1="272" x2="430" y2="315"/><line x1="875" y1="272" x2="875" y2="315"/></g>
+<g font-family="Inter,sans-serif" font-size="13" font-weight="700" fill="currentColor"><text x="515" y="56">yes</text><text x="390" y="150">no</text><text x="885" y="150">yes</text><text x="742" y="128">no</text></g>
+</svg>
+<figcaption>The single most important fact to check this week: does any KWAKU contract (prime, sub, or JV member's) meet the Qualifying Contract tests for an elective category?</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="band alt" id="kw-strategy">
+<div class="wrap">
+<h2>Recommended strategy</h2>
+<div class="phases">
+<div><span>Phase 1 · Now to Jan 5</span><h3>Team for a seat</h3><ul><li>Screen every KWAKU contract (including the founder's institutional work billed through KWAKU) against the QC tests: services, recent, documented, technically relevant</li><li>Pick the elective KWAKU can prove best: likely 2.2.3 (training, facilitation, outreach) or 2.2.1 (program and data analysis)</li><li>Pitch primes with a one-page capability statement focused on veteran retention research and facilitation</li><li>Join more than one team; it's allowed</li><li>Offer the founder as a candidate for key roles only if the education rule is confirmed</li></ul></div>
+<div><span>Phase 2 · 2027</span><h3>Win the first orders</h3><ul><li>After awards, contact every awardee as a ready VOSB sub for assessments, training, retention studies and recognition events</li><li>Deliver small fixed-price studies with measurable results</li><li>Collect signed documents, modifications and performance evaluations from day one</li><li>Build a bench of facilitators and researchers at several locations</li><li>Pursue state and local workforce and veteran programs in parallel</li></ul></div>
+<div><span>Phase 3 · 2028 and beyond</span><h3>Grow into a seat</h3><ul><li>Reach $1M in one 12-month period and three simultaneous locations</li><li>Form a Mentor-Protégé JV with an experienced recruiting firm</li><li>Seek a sponsored facility clearance through a prime or agency</li><li>Be ready for the next on-ramp with a pre-built Qualifying Contract file and self-scoring matrix</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="kw-gantt">
+<div class="wrap">
+<h2>Gantt chart: the 25-day teaming sprint</h2>
+<p>From Friday, December 11, 2026 to the deadline on Tuesday, January 5, 2027.</p>
+<div class="scroll"><div class="gantt" id="g1"></div></div>
+<h2 style="margin-top:40px">Gantt chart: the two-year build</h2>
+<p>By quarter. Award timing is not stated in the solicitation, so order work is shown from mid-2027 as an assumption.</p>
+<div class="scroll"><div class="gantt" id="g2"></div></div>
+</div>
+</section>
+
+<section class="band alt" id="kw-risk">
+<div class="wrap">
+<h2>Risk map</h2>
+<div class="grid2" style="align-items:start">
+<figure class="diag"><svg viewBox="0 0 440 400" role="img" aria-label="Risk matrix plotting likelihood against impact for eight risks; failing the experience gate and no prime partner are high likelihood and high impact.">
+<g font-family="Inter,sans-serif" fill="currentColor">
+<rect x="60" y="20" width="360" height="320" fill="none" stroke="currentColor" stroke-opacity=".4"/>
+<rect x="240" y="20" width="180" height="160" fill="#a3342a" fill-opacity=".16"/><rect x="60" y="180" width="180" height="160" fill="#2f7d4f" fill-opacity=".12"/>
+<text x="240" y="380" text-anchor="middle" font-size="13" font-weight="700">Likelihood →</text>
+<text x="22" y="180" text-anchor="middle" font-size="13" font-weight="700" transform="rotate(-90 22 180)">Impact →</text>
+<text x="70" y="360" font-size="12">low</text><text x="410" y="360" font-size="12" text-anchor="end">high</text>
+</g>
+<g id="riskdots" font-family="Archivo,sans-serif" font-size="13" font-weight="800" text-anchor="middle"></g>
+</svg><figcaption>Top right is where to act first.</figcaption></figure>
+<ol class="risks" id="risklist"></ol>
+</div>
+</div>
+</section>
+
+<section class="band" id="kw-kpi">
+<div class="wrap">
+<h2>What to measure</h2>
+<div class="grid4">
+<div class="card"><h3>By Dec 22</h3><ul><li>Qualifying contracts screened</li><li>Primes contacted (goal 5 to 10)</li><li>Teaming commitments (goal 1 to 2)</li></ul></div>
+<div class="card"><h3>By Jan 5</h3><ul><li>Subcontract agreements executed</li><li>Commitment letters and consents signed</li><li>Teams that submitted with KWAKU</li></ul></div>
+<div class="card"><h3>In 2027</h3><ul><li>Task orders won as a sub</li><li>Revenue in best 12-month window</li><li>Simultaneous locations served</li></ul></div>
+<div class="card"><h3>By 2028</h3><ul><li>Positive evaluations or CPARS</li><li>Qualifying contracts on file (goal 2+)</li><li>On-ramp readiness score</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="kw-next">
+<div class="wrap">
+<h2>Questions KWAKU should answer this week</h2>
+<ol class="qs">
+<li>Do we have any contract, task order or subcontract with official documents for services performed in the last five years? Which category does it fit?</li>
+<li>Was any of it at least $250,000 in a 12-month period (the past performance relevance bar)?</li>
+<li>Is our SAM.gov registration active, and which NAICS and PSC codes are listed? Is 541612 there?</li>
+<li>Which primes are bidding GEN VI, and who among them lacks strength in training, analysis or special programs?</li>
+<li>Does a Ph.D. satisfy the Contract Manager's “MA or MS” requirement in Section L? Ask the prime to confirm from the documents.</li>
+<li>Do we want to be on this vehicle long term, knowing the guaranteed minimum is $2,000 and work comes from competing for orders?</li>
+</ol>
+<a class="backbtn dark2" href="#main">← Back to the main summary</a>
+<p class="note" style="margin-top:20px">Sources: kwaku-rediscovered.com (home, founder, services and research pages, read December 11, 2026) and the GEN VI program facts in the main summary. Odds and scores are analytical judgments, not predictions of the Army's evaluation.</p>
+</div>
+</section>
+</div>
+
 
 <script>
 {
@@ -540,5 +1103,244 @@ cl.addEventListener('change',e=>{saved[e.target.id.slice(1)]=e.target.checked;tr
 }
 </script>
 <script>for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}</script>
+
+<div id="dxview" class="kw" hidden>
+<header class="band dxhero" id="diag">
+<div class="wrap">
+<div class="kwtop"><img src="data:image/png;base64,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" alt="KWAKU-Rediscovered logo" class="kwlogo"><a class="backbtn" href="#main">← Back to the main summary</a></div>
+<h1>KWAKU Recruiting Diagnostic: score 20 parts of a DoD recruiting operation and see where to act first</h1>
+<p class="lede">A self-assessment for a military recruiting organization, adapted for the Department of Defense from the “Anatomy of a World-Class Recruiting Organization” framework. Rate each item from 1 to 5 and say how relevant it is to the mission. The priority matrix below updates as you go: the key priorities are items with low scores and high relevance.</p>
+<div class="scale"><span><b>5</b> We are outstanding at this</span><span><b>4</b> We are good at this</span><span><b>3</b> We are okay at this</span><span><b>2</b> We are not good at this</span><span><b>1</b> We are awful at this</span></div>
+<div class="dxmeta">
+<div class="dxfields">
+<label>Organization<input id="dxorg" data-k="org" type="text" placeholder="e.g. U.S. Army Recruiting Command" autocomplete="off"></label>
+<label>Division<input id="dxdiv" data-k="div" type="text" placeholder="e.g. 1st Recruiting Brigade" autocomplete="off"></label>
+<label>Project Leader<input id="dxlead" data-k="lead" type="text" placeholder="Name and title" autocomplete="off"></label>
+<label>Project ID<input id="dxpid" data-k="pid" type="text" placeholder="e.g. KR-DX-2027-01" autocomplete="off"></label>
+</div>
+<button class="dxbtn prbtn" type="button">Print priorities and recommendations</button>
+<button class="dxbtn" type="button" id="dxcopy">Copy results</button>
+<button class="dxbtn" type="button" id="dxreset">Clear all scores</button>
+<span id="dxmsg" class="note" style="color:#d3dcea" aria-live="polite"></span>
+</div>
+</div>
+</header>
+<section class="band" id="dx-items">
+<div class="wrap" id="dxdomains"></div>
+</section>
+<section class="band alt" id="dx-results">
+<div class="wrap">
+<h2>Scores</h2>
+<div class="dxsum" id="dxsum"></div>
+<div id="dxbars" style="margin-top:18px"></div>
+</div>
+</section>
+<section class="band" id="dx-matrix">
+<div class="wrap">
+<h2>Priority matrix</h2>
+<p>Each numbered circle is one question, placed by its score (rows) and relevance (columns). Act first on the red zone: weak scores on things that matter most.</p>
+<div class="mxwrap">
+<div><div class="mx" id="mx" role="img" aria-label="Priority matrix of scores against relevance"></div>
+<p class="axis">Rows: score from 1 (awful) to 5 (outstanding). Columns: relevance, from most to least.</p>
+<div class="pend" id="pend"></div></div>
+<div><h3>Ranked priorities</h3><ol class="plist" id="plist"></ol></div>
+</div>
+<h3 style="margin-top:32px">Recommendations</h3>
+<p>Suggested actions for every item in the red (key priority) and amber (improve) zones, most urgent first.</p>
+<div id="recs" class="recs"></div>
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px"><button class="dxbtn dark3 prbtn" type="button">Print priorities and recommendations</button><span class="note" id="prmsg" aria-live="polite"></span></div>
+<a class="backbtn dark2" href="#main">← Back to the main summary</a>
+<p class="note" style="margin-top:20px">Adapted from “Anatomy of a World-Class Recruiting Organization” (Corporate Executive Board, 2002), reworded for DoD military recruiting. Scores are saved only in this browser.</p>
+</div>
+</section>
+</div>
+<script>
+{
+const fit=[
+["2.2.2 Recruiting and Retention","Required",2,"Retention and belonging studies, listening sessions and a veterans research focus touch the retention side. No recruiting operations, applicant tracking or credentialing shown."],
+["2.2.1 Professional Program Support","Elective",4,"Commissioned research, policy evaluation, workforce landscape studies and data analysis fit well. No IT or HR systems work shown."],
+["2.2.3 Logistical / Operational","Elective",4,"Training, facilitation, outreach, retreats and workshops are core services. Property management and distribution are not."],
+["2.2.4 General Administration","Elective",1,"Reception, ombudsman, records and schedule management are not among KWAKU's services."],
+["2.2.5 Special Programs","Elective",3,"Keynotes, convenings and leadership salons are close to protocol, public relations and ceremonies, but formal military protocol isn't shown."]];
+document.getElementById('fitbars').innerHTML=fit.map(f=>`<div class="row"><div class="t"><b>${f[0]}</b><small>${f[1]} · ${f[2]} of 5</small></div><div class="meter" role="img" aria-label="${f[2]} of 5">${[1,2,3,4,5].map(i=>`<i class="${i<=f[2]?'f':''}"></i>`).join('')}</div><p class="why">${f[3]}</p></div>`).join('');
+const P={ok:'Likely met',q:'To verify',no:'Likely gap'};
+const gate=[
+["Small business","Small under NAICS 541612 ($29M size standard)","ok","A boutique firm; VOSB certified per the website."],
+["SAM.gov and PIEE","Active registration, UEI, PIEE roles","q","Certification suggests a SAM record exists; codes and status aren't shown."],
+["Recruiting and Retention QC","A Qualifying Contract in the mandatory category","no","No recruiting contracts visible. A JV member or prime would have to bring this."],
+["Two prime QCs","At least two QCs performed directly as prime","no","No federal-style prime contracts visible."],
+["Two electives","Exactly two elective categories, each backed by a valid QC","q","Content fits 2.2.1 and 2.2.3; documented contracts are needed."],
+["$1M in 12 months","$1M on a single QC in one continuous 12-month period","no","Unlikely at current scale; confirm with revenue records."],
+["Three locations","3 sites at once, overlapping at least 90 days","no","Single Baltimore office; past multi-site work unknown."],
+["Recency","1 year of consecutive performance in the last 5 years","q","Depends on what contracts exist."],
+["Official proof","Signed awards, bilateral PWS excerpts and mods, pinpoint citations","q","Self-written narratives don't count."],
+["Key personnel","Contract Manager and Alternate with MA or MS, 2-page resumes","q","Founder holds a Ph.D.; confirm it meets the rule. An alternate is needed."],
+["Clearance","SECRET FCL not needed to win; needed for some orders","ok","Not required for the base award."]];
+document.getElementById('gatebody').innerHTML=gate.map(g=>`<tr><td>${g[0]}</td><td>${g[1]}</td><td><span class="pill ${g[2]}">${P[g[2]]}</span> ${g[3]}</td></tr>`).join('');
+const risks=[["Failing the experience gate as a solo prime",5,5],["No prime commits to KWAKU in time",4,4],["A prime's compliance error sinks the whole team",2,5],["A seat brings little revenue ($2,000 minimum)",4,2],["Price competition on task orders",3,3],["Can't staff surge or overseas orders",3,4],["No facility clearance blocks some orders",3,2],["Founder bandwidth and key-person dependence",4,3]];
+document.getElementById('riskdots').innerHTML=risks.map((r,i)=>{const x=60+(r[1]-.5)*72,y=340-(r[2]-.5)*64;return `<circle cx="${x}" cy="${y}" r="15" fill="${r[1]+r[2]>=8?'#a3342a':r[1]+r[2]>=6?'#c9a227':'#2f7d4f'}"/><text x="${x}" y="${y+4.5}" fill="#fff">${i+1}</text>`}).join('');
+document.getElementById('risklist').innerHTML=risks.map(r=>`<li>${r[0]} <span class="note">(likelihood ${r[1]}, impact ${r[2]})</span></li>`).join('');
+function gantt(el,cols,heads,rows,weekend){
+  el.style.gridTemplateColumns=`minmax(200px,260px) repeat(${cols},minmax(0,1fr))`;
+  let h=`<div class="gl gh" style="grid-column:1">Task</div>`+heads.map((t,i)=>`<div class="gh${weekend&&weekend(i)?' we':''}" style="grid-column:${i+2}">${t}</div>`).join('');
+  rows.forEach((r,ri)=>{const row=ri+2;h+=`<div class="gl" style="grid-row:${row};grid-column:1">${r[0]}</div><div style="grid-row:${row};grid-column:2/${cols+2}"></div>`;
+    if(r[3]==='m')h+=`<div class="gm" style="grid-row:${row};grid-column:${r[1]+2}" title="milestone">◆</div>`;
+    else h+=`<div class="gb ${r[3]||''}" style="grid-row:${row};grid-column:${r[1]+2}/${r[2]+3}"></div>`;});
+  el.innerHTML=h;}
+const days=[];for(let i=0;i<26;i++){const d=new Date(2026,11,11+i);days.push(d.getDate())}
+gantt(document.getElementById('g1'),26,days,[
+["Screen past contracts against the QC tests",0,2],
+["Update SAM.gov codes and capability statement",0,5],
+["Identify and contact 5–10 primes",1,7],
+["Send PPQs to KWAKU's own references",4,10,"k"],
+["Teaming talks, NDA and work-share terms",4,11],
+["Decision: prime commits?",11,11,"m"],
+["Assemble QC evidence pages for the prime",5,16],
+["Execute subcontract agreement",11,20,"k"],
+["Commitment letter and past performance consent",14,21,"k"],
+["Feed prime's staffing narrative and org chart",12,22],
+["Prime compliance review and upload",22,25,"p"],
+["Proposals due Jan 5, 4 PM CST",25,25,"m"]],
+i=>{const w=new Date(2026,11,11+i).getDay();return w===0||w===6});
+gantt(document.getElementById('g2'),8,["Q1 27","Q2 27","Q3 27","Q4 27","Q1 28","Q2 28","Q3 28","Q4 28"],[
+["Government-facing brand: SAM, SBA profile, capability statement",0,0],
+["State and local workforce and veteran programs",0,5,"p"],
+["Outreach to GEN VI awardees (award date assumed)",1,3],
+["Subcontract work on task orders",2,7,"k"],
+["Build a facilitator and researcher bench at 3+ sites",1,4],
+["Document past performance and evaluations",2,7],
+["Reach $1M in one 12-month period",4,6,"k"],
+["Form a Mentor-Protégé JV",4,6],
+["Facility clearance through a sponsor",5,7,"p"],
+["On-ramp ready: QC file and self-scoring matrix",6,7,"k"]]);
+const views={main:document.getElementById('mainview'),kw:document.getElementById('kwview'),dx:document.getElementById('dxview')};
+function route(){const h=location.hash.slice(1);const v=(h==='kwaku'||h.startsWith('kw-'))?'kw':(h==='diag'||h.startsWith('dx-'))?'dx':'main';
+  const was=document.body.dataset.view||'main';for(const k in views)views[k].hidden=k!==v;document.body.dataset.view=v;
+  if(h==='main'){scrollTo(0,0);return}
+  const el=h&&document.getElementById(h);if(el&&(v!==was||v!=='main'))el.scrollIntoView();else if(v!==was)scrollTo(0,0);}
+addEventListener('hashchange',route);route();
+}
+</script>
+<script>
+{
+const D=[["Attracting talent",[
+["Recruiting brand","We have a clear, strong recruiting brand. It works as a talent magnet, explains what serving offers, and gets prospects excited about joining."],
+["Digital presence","Our recruiting website and digital channels attract the right prospects and help them judge whether service is a good fit."],
+["Sourcing","We find the best prospects, and recruiters know every relevant source: high schools, colleges, JROTC, community leaders, families and influencers."],
+["Diverse pipeline","We have a robust pipeline of diverse, qualified prospects at all times, across every region and specialty."],
+["Working with units and stations","We work closely with station commanders and gaining units. We understand their specialty needs in detail and give them the tools for effective interviews."],
+["Data and online tools","We use online tools and market data to build rich prospect profiles and focus on the eligible population."]]],
+["Candidate selection",[
+["Early screening","We screen early and well for eligibility (medical, conduct, aptitude and fitness) so recruiters spend time on high-potential applicants."],
+["School and college programs","Our high school, college and ROTC programs are optimized. We track yield by school and rotate schools in and out as needed."],
+["Engagement through enlistment","Applicants stay engaged from first contact through processing and the delayed entry period. It's easy to reach us and easy to apply."],
+["Quality of accessions","We enlist or commission the best-qualified candidates for each specialty."]]],
+["End-to-end talent management",[
+["Ship and onboarding","Hand-off from contract to initial training is seamless. Delayed entry losses are low and new members have what they need from week one."],
+["Retention and transitions","Retention, reenlistment and moves between Active duty, the Reserve and the National Guard are transparent and supported by clear rules."],
+["Veteran and alumni ties","We keep strong relationships with veterans and former members, track top talent after separation, and bring prior-service members back effectively."],
+["Workforce planning","Strategic workforce planning sets accession goals and allocates scarce recruiting resources where they matter most."]]],
+["Management and organization of recruiting",[
+["Value chain and partners","We have mapped the recruiting value chain, know our core strengths, and use contractors and partners where they add value."],
+["Agility","Recruiting can scale up or down quickly when mission goals, policy or budgets change."],
+["National standards, local fit","Processes are standardized across the enterprise where it helps, and tailored to each local market where needed."],
+["Metrics","Our metrics go beyond volume and speed to cover quality, retention, attrition and cost, and they show where to improve."],
+["Recruiting systems","Our applicant tracking and recruiting systems are the right solution for today's needs."],
+["Contractor performance","We monitor contractor and vendor performance continuously, managing them for value and cost."]]]];
+const Q=[];D.forEach((d,di)=>d[1].forEach(q=>Q.push({d:di,t:q[0],x:q[1]})));
+const RC=["Refresh the service value proposition with message testing in priority markets, and align ads, recruiter talking points and digital content to one brand story.", "Audit the recruiting website and social channels for clarity, mobile speed and fit tools such as career quizzes and specialty explorers. Track lead conversion by channel.", "Map every prospect source by yield and cost. Train recruiters on underused sources such as JROTC, community colleges, centers of influence and veteran families.", "Set pipeline targets by region and population segment, partner with community organizations and minority-serving institutions, and review the pipeline monthly.", "Hold quarterly needs sessions with gaining units and station commanders, and give interviewers structured guides for each specialty.", "Adopt market segmentation data and prospect profiling, and use propensity models to focus recruiter time on the most likely prospects.", "Move eligibility pre-screening earlier (medical history, waivers, practice aptitude tests) and use prep programs for near-qualified applicants.", "Track yield by school, rotate low-yield schools out, and invest in high-yield ROTC and campus partnerships.", "Give each applicant one point of contact through processing and the delayed entry period, with regular touchpoints, family events and simple status updates.", "Define quality-of-accession measures such as aptitude and first-term attrition, and recognize recruiters for quality, not only volume.", "Strengthen delayed entry sustainment and ship readiness (fitness prep, document checks), and measure delayed entry loss and early training attrition.", "Make Reserve and National Guard transition options visible early, and streamline transfer counseling and paperwork.", "Build a veteran and alumni network for referrals and prior-service re-accession, and track separating high performers.", "Link accession goals to multi-year force needs by specialty and location, and assign recruiters by market potential.", "Map the recruiting value chain and decide which steps stay in-house and which to contract, such as market research, events and analytics.", "Write surge playbooks and set up flexible capacity (contract recruiters, temporary stations) so recruiting can scale quickly.", "Standardize core processes and data enterprise-wide while giving battalions room to tailor local marketing and outreach.", "Build a balanced scorecard: volume, quality, cost per accession, time to contract, delayed entry loss and first-term attrition.", "Review applicant tracking and CRM fit, and fix data hand-offs between recruiting, processing and training systems.", "Set performance standards and quarterly reviews for recruiting contractors, and tie incentives to quality outcomes."];
+const REL=[["vr","Very relevant",3],["r","Relevant",2],["nr","Not relevant",0]];
+const KEY='kwaku-dx-v1';let st={s:{},r:{},org:''};
+try{const v=JSON.parse(localStorage.getItem(KEY)||'null');if(v&&v.s)st=Object.assign(st,v)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let n=0;
+document.getElementById('dxdomains').innerHTML=D.map((d,di)=>{const items=d[1].map(()=>{const i=n++,q=Q[i];return `<div class="q" id="q${i+1}"><div class="qh"><span class="qn">${i+1}</span><div><b>${q.t}</b><p>${q.x}</p></div></div>
+<div class="ctl"><span>Score</span><div class="seg sc" role="group" aria-label="Score for question ${i+1}">${[1,2,3,4,5].map(v=>`<button type="button" data-q="${i}" data-s="${v}" aria-pressed="false">${v}</button>`).join('')}</div></div>
+<div class="ctl"><span>Relevance</span><div class="seg rel" role="group" aria-label="Relevance for question ${i+1}">${REL.map(r=>`<button type="button" data-q="${i}" data-r="${r[0]}" aria-pressed="false">${r[1]}</button>`).join('')}</div></div></div>`}).join('');
+ return `<div class="dom" id="dx-d${di+1}"><h3>${d[0]} <small id="dsub${di}"></small></h3><div class="qgrid">${items}</div></div>`}).join('');
+document.querySelectorAll('.dxfields input').forEach(inp=>{const k=inp.dataset.k;inp.value=st[k]||'';inp.addEventListener('input',()=>{st[k]=inp.value;save()})});
+document.getElementById('dxdomains').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=b.dataset.q;
+ if(b.dataset.s){const v=+b.dataset.s;st.s[i]=st.s[i]===v?undefined:v}else{st.r[i]=st.r[i]===b.dataset.r?undefined:b.dataset.r}
+ save();render()});
+function zone(sc,r){if(r==='nr')return 4;if(r==='vr')return sc<=2?1:sc===3?2:3;return sc<=2?2:3}
+const ZN={1:'Key priority',2:'Improve',3:'Sustain',4:'Monitor'};
+function render(){
+ Q.forEach((q,i)=>{const card=document.getElementById('q'+(i+1));card.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',st.s[i]==+b.dataset.s));card.querySelectorAll('[data-r]').forEach(b=>b.setAttribute('aria-pressed',st.r[i]===b.dataset.r));card.classList.toggle('done',!!(st.s[i]&&st.r[i]))});
+ const scored=Q.map((q,i)=>st.s[i]).filter(Boolean),tot=scored.reduce((a,b)=>a+b,0);
+ const full=Q.filter((q,i)=>st.s[i]&&st.r[i]).length;
+ const keys=Q.map((q,i)=>i).filter(i=>st.s[i]&&st.r[i]&&zone(st.s[i],st.r[i])===1).length;
+ document.getElementById('dxsum').innerHTML=`<div><b>${tot} / 100</b><span>total score (${scored.length} of 20 scored)</span></div><div><b>${scored.length?(tot/scored.length).toFixed(1):'–'}</b><span>average score</span></div><div><b>${full} / 20</b><span>items with score and relevance</span></div><div><b style="color:#c0463a">${keys}</b><span>key priorities found</span></div>`;
+ document.getElementById('dxbars').innerHTML=D.map((d,di)=>{const idx=Q.map((q,i)=>i).filter(i=>Q[i].d===di),sc=idx.map(i=>st.s[i]).filter(Boolean),sum=sc.reduce((a,b)=>a+b,0),max=idx.length*5;
+  document.getElementById('dsub'+di).textContent=`${sum} of ${max} points`;
+  return `<div class="dbar"><b>${d[0]}</b><i><em style="width:${(sum/max*100).toFixed(1)}%"></em></i><span>${sum}/${max}</span></div>`}).join('');
+ let h='<div></div>'+REL.map(r=>`<div class="h">${r[1]}</div>`).join('');
+ for(let sc=1;sc<=5;sc++){h+=`<div class="rl">${sc}<small>${['','awful','not good','okay','good','outstanding'][sc]}</small></div>`;
+  REL.forEach(r=>{const z=zone(sc,r[0]);const dots=Q.map((q,i)=>i).filter(i=>st.s[i]===sc&&st.r[i]===r[0]).map(i=>`<span class="dot" title="${i+1}. ${esc(Q[i].t)}">${i+1}</span>`).join('');h+=`<div class="cell z${z}" data-z="${ZN[z]}">${dots}</div>`})}
+ document.getElementById('mx').innerHTML=h;
+ const pend=Q.map((q,i)=>i).filter(i=>!(st.s[i]&&st.r[i]));
+ document.getElementById('pend').innerHTML=pend.length?`Not placed yet (needs a score and a relevance): ${pend.map(i=>`<a href="#q${i+1}" class="dot" style="text-decoration:none" title="${esc(Q[i].t)}">${i+1}</a>`).join('')}`:'All 20 items are placed.';
+ const ranked=Q.map((q,i)=>i).filter(i=>st.s[i]&&st.r[i]&&st.r[i]!=='nr').map(i=>({i,p:(6-st.s[i])*REL.find(r=>r[0]===st.r[i])[2],z:zone(st.s[i],st.r[i])})).sort((a,b)=>b.p-a.p||a.i-b.i);
+ const col={1:'#f3c9c3;color:#7a1f16',2:'#f6e2b3;color:#6b4c00',3:'#d6ead9;color:#1d5a35'};
+ const urgent=ranked.filter(o=>o.z<=2);
+ document.getElementById('recs').innerHTML=urgent.length?urgent.map(o=>`<div class="rec"><span class="dot" style="background:${o.z===1?'#a3342a':'#9a6b00'}">${o.i+1}</span><div><b>${esc(Q[o.i].t)} · ${ZN[o.z]}</b><p>${RC[o.i]}</p></div></div>`).join(''):'<p class="empty">No items in the red or amber zones yet. Score items and set their relevance to see recommendations.</p>';
+ document.getElementById('plist').innerHTML=ranked.length?ranked.map(o=>`<li><span class="dot" style="background:${o.z===1?'#a3342a':o.z===2?'#9a6b00':'#2f7d4f'}">${o.i+1}</span><span>${esc(Q[o.i].t)} <span class="note">score ${st.s[o.i]}</span></span><span class="tag2" style="background:${col[o.z]}">${ZN[o.z]}</span></li>`).join(''):'<li class="empty" style="display:block">Score items and set their relevance to see a ranked list here.</li>';
+}
+render();
+const msg=document.getElementById('dxmsg');
+document.getElementById('dxreset').addEventListener('click',()=>{if(msg.dataset.arm!=='1'){msg.dataset.arm='1';msg.textContent='Press again to clear every score.';setTimeout(()=>{msg.dataset.arm='';msg.textContent=''},4000);return}
+ st={s:{},r:{},org:st.org,div:st.div,lead:st.lead,pid:st.pid};save();render();msg.dataset.arm='';msg.textContent='Scores cleared.'});
+
+const RCSS=`body{font:12pt/1.45 Arial,Helvetica,sans-serif;color:#111;margin:0;padding:18mm 14mm}h1{font-size:20pt;margin:0 0 4px;color:#0f2747}h2{font-size:14pt;color:#0f2747;border-bottom:2px solid #0f2747;padding-bottom:3px;margin:18px 0 8px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:3px solid #c9a227;padding-bottom:10px;margin-bottom:12px}.top img{height:52px}
+table.meta{border-collapse:collapse;width:100%}table.meta td{border:1px solid #bbb;padding:5px 8px;font-size:11pt}table.meta td:nth-child(odd){background:#eef1f6;font-weight:bold;width:16%}
+.sum{display:flex;gap:10px;margin-top:10px}.sum div{flex:1;border:1px solid #bbb;border-radius:6px;padding:6px 8px}.sum b{display:block;font-size:16pt}
+table.pmx{border-collapse:separate;border-spacing:3px;width:100%;table-layout:fixed}table.pmx th{font-size:10pt}table.pmx td{height:46px;vertical-align:top;border-radius:4px;padding:4px;font-size:9pt}
+table.pmx td.r{width:13%;text-align:center;font-weight:bold;font-size:13pt;vertical-align:middle}
+.z1{background:#f3c9c3}.z2{background:#f6e2b3}.z3{background:#d6ead9}.z4{background:#e4e6ea}
+.d{display:inline-block;width:22px;height:22px;line-height:22px;border-radius:50%;text-align:center;color:#fff;font-weight:bold;font-size:9pt;margin:1px;background:#0f2747}
+.z1 .d,.d.z1{background:#a3342a}.z2 .d,.d.z2{background:#9a6b00}.z3 .d,.d.z3{background:#2f7d4f}.z4 .d{background:#6a7282}
+.lab{font-size:8pt;font-weight:bold;opacity:.7;float:right}
+ol.rk{margin:0;padding-left:0;list-style:none}ol.rk li{padding:4px 0;border-bottom:1px solid #ddd}
+.rc{break-inside:avoid;padding:6px 0;border-bottom:1px solid #ddd}.rc b{color:#0f2747}
+.foot{margin-top:16px;font-size:9pt;color:#555}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{margin:0}`;
+function reportBody(){
+ const logo=document.querySelector('#dxview .kwlogo').src;const d=new Date();const today=d.toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
+ const ranked=Q.map((q,i)=>i).filter(i=>st.s[i]&&st.r[i]&&st.r[i]!=='nr').map(i=>({i,p:(6-st.s[i])*REL.find(r=>r[0]===st.r[i])[2],z:zone(st.s[i],st.r[i])})).sort((a,b)=>b.p-a.p||a.i-b.i);
+ const tot=Q.reduce((a,q,i)=>a+(st.s[i]||0),0),n=Q.filter((q,i)=>st.s[i]).length;
+ let mx='<table class="pmx"><tr><th></th>'+REL.map(r=>`<th>${r[1]}</th>`).join('')+'</tr>';
+ for(let sc=1;sc<=5;sc++){mx+=`<tr><td class="r">${sc}</td>`+REL.map(r=>{const z=zone(sc,r[0]);return `<td class="z${z}"><span class="lab">${ZN[z]}</span>${Q.map((q,i)=>i).filter(i=>st.s[i]===sc&&st.r[i]===r[0]).map(i=>`<span class="d">${i+1}</span>`).join('')}</td>`}).join('')+'</tr>'}
+ mx+='</table><p style="font-size:9pt;color:#555;margin:4px 0 0">Rows: score 1 (awful) to 5 (outstanding). Columns: relevance from most to least.</p>';
+ const urgent=ranked.filter(o=>o.z<=2);
+ return `<div class="top"><div><h1>KWAKU Recruiting Diagnostic</h1><div>Priority map and recommendations · ${today}</div></div><img src="${logo}" alt="KWAKU-Rediscovered"></div>
+<table class="meta"><tr><td>Organization</td><td>${esc(st.org||'')}</td><td>Division</td><td>${esc(st.div||'')}</td></tr><tr><td>Project Leader</td><td>${esc(st.lead||'')}</td><td>Project ID</td><td>${esc(st.pid||'')}</td></tr></table>
+<div class="sum"><div><b>${tot} / 100</b>total score (${n} of 20 scored)</div><div><b>${n?(tot/n).toFixed(1):'–'}</b>average score</div><div><b>${ranked.filter(o=>o.z===1).length}</b>key priorities</div></div>
+<h2>Priority matrix</h2>${mx}
+<h2>Ranked priorities</h2>${ranked.length?'<ol class="rk">'+ranked.map(o=>`<li><span class="d z${o.z}">${o.i+1}</span> ${esc(Q[o.i].t)} · score ${st.s[o.i]}, ${REL.find(r=>r[0]===st.r[o.i])[1]} · <b>${ZN[o.z]}</b></li>`).join('')+'</ol>':'<p>No items scored yet.</p>'}
+<h2>Recommendations</h2>${urgent.length?urgent.map(o=>`<div class="rc"><b>${o.i+1}. ${esc(Q[o.i].t)} (${ZN[o.z]})</b><br>${RC[o.i]}</div>`).join(''):'<p>No items in the key priority or improve zones.</p>'}
+<p class="foot">Prepared with the KWAKU Recruiting Diagnostic, adapted for DoD recruiting from “Anatomy of a World-Class Recruiting Organization” (Corporate Executive Board, 2002). KWAKU-Rediscovered · Veteran-owned · Baltimore, MD.</p>`}
+let dl=null;try{if(window.claude&&claude.use)claude.use('downloads').then(x=>{dl=x}).catch(()=>{})}catch(e){}
+const pm=document.getElementById('prmsg');
+document.querySelectorAll('.prbtn').forEach(b=>b.addEventListener('click',async()=>{
+ const body=reportBody();
+ if(dl){const html=`<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>KWAKU Recruiting Diagnostic ${esc(st.pid||'')}</title><style>${RCSS}</style></head><body>${body}<script>addEventListener('load',()=>setTimeout(()=>print(),300))<\/script></body></html>`;
+  const name='KWAKU-Recruiting-Diagnostic'+(st.pid?'-'+st.pid.replace(/[^\w-]+/g,'_'):'')+'.html';
+  try{await dl.save({filename:name,data:html});pm.textContent=msg.textContent='Report saved. Open the file and it will open the print dialog.'}catch(e){pm.textContent=msg.textContent=e&&e.code==='declined'?'Save cancelled.':'Printing is not available in this view. Open the downloaded HTML file to print.'}
+  return}
+ let pa=document.getElementById('printarea');if(!pa){pa=document.createElement('div');pa.id='printarea';document.body.appendChild(pa)}
+ pa.innerHTML=`<style>@media print{#printarea{font:12pt/1.45 Arial,Helvetica,sans-serif}}${RCSS.replace(/body\{/,'#printarea{')}</style>`+body;
+ try{window.print()}catch(e){pm.textContent=msg.textContent='Printing is blocked here.'}
+}));
+document.getElementById('dxcopy').addEventListener('click',async()=>{const lines=['KWAKU Recruiting Diagnostic',`Organization: ${st.org||'-'}`,`Division: ${st.div||'-'}`,`Project Leader: ${st.lead||'-'}`,`Project ID: ${st.pid||'-'}`,''];
+ Q.forEach((q,i)=>lines.push(`${i+1}. ${q.t}: score ${st.s[i]||'-'}, ${st.r[i]?REL.find(r=>r[0]===st.r[i])[1]:'relevance not set'}${st.s[i]&&st.r[i]?' ('+ZN[zone(st.s[i],st.r[i])]+')':''}`));
+ const tot=Q.reduce((a,q,i)=>a+(st.s[i]||0),0);lines.push('',`Total: ${tot}/100`);
+ try{await navigator.clipboard.writeText(lines.join('\n'));msg.textContent='Results copied.'}catch(e){msg.textContent='Copy was blocked by the browser.'}});
+}
+</script>
+<script>
+{const links=[...document.querySelectorAll('nav.scroll a')];const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+const navObs=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){links.forEach(l=>l.classList.remove('on'));const a=map.get(e.target.id);if(a){a.classList.add('on');if(innerWidth<800){const n=a.closest('nav');n.scrollTo({left:a.offsetLeft-n.clientWidth/2+a.offsetWidth/2})}}}}},{rootMargin:'-20% 0px -70% 0px'});
+map.forEach((a,id)=>{const el=document.getElementById(id);if(el)navObs.observe(el)});}
+</script>
 </body>
 </html>
